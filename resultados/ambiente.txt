@@ -1,0 +1,8 @@
+Data do teste: 27/11/2026 14:30
+Sistema operacional: Windows-10-10.0.19045-SP0
+Processador: Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+Nucleos fisicos / logicos: 4 / 8
+Memoria RAM total: 7.8 GB
+Python: 3.12.6
+MySQL: 8.0.46
+MongoDB: 8.0.38

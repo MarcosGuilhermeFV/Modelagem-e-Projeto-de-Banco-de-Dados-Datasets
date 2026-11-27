@@ -1,0 +1,11 @@
+banco,dataset,rodada,operacao,tempo_s,cpu_pct,ram_mb,linhas
+MySQL,pequeno,1,insercao,0.104,0.0,9.4,1000
+MySQL,pequeno,1,consulta_simples,0.0192,0.0,9.4,1000
+MySQL,pequeno,1,consulta_complexa,0.0283,0.0,9.4,5
+MySQL,pequeno,1,atualizacao,0.0364,0.0,9.4,205
+MySQL,pequeno,1,exclusao,0.0128,0.0,9.4,65
+MongoDB,pequeno,1,insercao,0.041,4.2,36.1,1000
+MongoDB,pequeno,1,consulta_simples,0.0169,0.0,36.2,1000
+MongoDB,pequeno,1,consulta_complexa,0.097,3.6,37.6,5
+MongoDB,pequeno,1,atualizacao,0.0166,6.3,37.8,205
+MongoDB,pequeno,1,exclusao,0.0083,0.0,37.8,65

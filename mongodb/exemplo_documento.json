@@ -1,0 +1,26 @@
+{
+  "_id": { "$oid": "6743a1f0c2b5e8a1d4f00001" },
+  "sku": "P6879",
+  "produto": {
+    "nome": "Jacket",
+    "categoria": "Apparel"
+  },
+  "fornecedor": "S535",
+  "preco": 53.85,
+  "desconto": 5,
+  "taxa_imposto": 15,
+  "estoque": 150,
+  "cliente": {
+    "faixa_etaria": "35-44",
+    "genero": "Male",
+    "cidade": "New York",
+    "pais": "USA"
+  },
+  "envio": {
+    "metodo": "Standard",
+    "custo": 23.32
+  },
+  "taxa_devolucao": 4.49,
+  "sazonal": true,
+  "indice_popularidade": 56
+}

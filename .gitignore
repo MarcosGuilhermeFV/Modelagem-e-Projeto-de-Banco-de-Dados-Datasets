@@ -1,0 +1,7 @@
+# CSV original do Kaggle (104 MB, passa do limite do GitHub)
+diversified_ecommerce_dataset.csv
+archive.zip
+
+__pycache__/
+*.pyc
+.venv/

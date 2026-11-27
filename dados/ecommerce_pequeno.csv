@@ -1,0 +1,1001 @@
+Product ID,Product Name,Category,Price,Discount,Tax Rate,Stock Level,Supplier ID,Customer Age Group,Customer Location,Customer Gender,Shipping Cost,Shipping Method,Return Rate,Seasonality,Popularity Index
+P5245,Magazines,Books,1522.61,5,10,308,S248,55+,"Toronto, Canada",Female,12.37,Overnight,15.24,No,79
+P2115,Dishwasher,Home Appliances,1853.07,20,5,117,S113,18-24,"Chicago, USA",Male,34.0,Standard,19.15,No,75
+P5690,Blender,Home Appliances,1089.7,15,12,368,S567,25-34,"Toronto, Canada",Non-Binary,22.95,Overnight,17.55,No,69
+P2516,Biographies,Books,708.86,0,10,220,S721,18-24,"Tokyo, Japan",Non-Binary,46.94,Express,7.69,No,73
+P7262,Speaker,Electronics,1010.11,25,5,455,S611,18-24,"Berlin, Germany",Male,24.42,Standard,12.58,Yes,73
+P8089,Textbooks,Books,72.02,10,15,479,S381,55+,"Toronto, Canada",Male,1.12,Overnight,6.52,No,38
+P8142,Toaster,Home Appliances,1203.61,20,10,18,S393,45-54,"London, UK",Non-Binary,37.29,Overnight,12.55,No,36
+P6908,Graphic Novels,Books,1757.67,0,10,437,S148,18-24,"Chicago, USA",Non-Binary,29.34,Overnight,7.56,Yes,10
+P6364,Washing Machine,Home Appliances,1150.72,0,5,270,S810,45-54,"Paris, France",Male,2.79,Overnight,6.19,Yes,26
+P3116,Vacuum Cleaner,Home Appliances,909.82,0,15,24,S583,18-24,"Dubai, UAE",Non-Binary,19.53,Standard,18.54,No,36
+P5561,Hiking Shoes,Footwear,656.79,5,8,366,S227,55+,Singapore,Non-Binary,33.44,Standard,6.68,No,78
+P2348,Magazines,Books,863.22,25,5,139,S706,45-54,"Toronto, Canada",Female,20.74,Overnight,16.04,No,30
+P9238,Skirt,Apparel,545.33,10,8,288,S847,45-54,"Phoenix, USA",Non-Binary,41.74,Express,2.14,No,36
+P7953,Vacuum Cleaner,Home Appliances,318.5,5,15,127,S108,35-44,Singapore,Female,13.42,Standard,2.71,No,99
+P3372,Vacuum Cleaner,Home Appliances,1626.53,20,5,345,S308,55+,"Phoenix, USA",Male,4.56,Standard,11.7,No,77
+P5807,Graphic Novels,Books,328.44,0,10,78,S417,45-54,"Tokyo, Japan",Non-Binary,47.13,Express,17.08,No,78
+P2845,Shorts,Apparel,1941.1,15,10,386,S677,45-54,"Houston, USA",Male,35.36,Standard,15.22,No,24
+P9074,Gaming Console,Electronics,215.38,10,15,177,S622,18-24,"Toronto, Canada",Male,44.93,Express,3.19,Yes,36
+P9723,Air Conditioner,Home Appliances,629.03,15,15,88,S692,35-44,"Mumbai, India",Non-Binary,10.75,Express,14.73,Yes,45
+P3926,Dress,Apparel,924.05,10,8,318,S967,55+,"Sydney, Australia",Non-Binary,48.1,Express,6.73,No,50
+P5685,Slippers,Footwear,65.68,15,8,239,S616,35-44,"Paris, France",Female,36.55,Overnight,6.45,Yes,3
+P8843,Toaster,Home Appliances,645.56,0,12,206,S700,35-44,"Dubai, UAE",Non-Binary,22.39,Standard,10.26,Yes,61
+P5880,Toaster,Home Appliances,1043.2,5,15,75,S815,35-44,Singapore,Non-Binary,1.59,Express,15.61,Yes,56
+P3923,Dress,Apparel,342.91,0,15,477,S970,55+,"Phoenix, USA",Non-Binary,15.2,Standard,2.39,Yes,5
+P1349,Graphic Novels,Books,338.92,15,8,144,S237,25-34,"Tokyo, Japan",Non-Binary,40.61,Express,3.55,Yes,65
+P2062,Cookbooks,Books,1439.17,0,5,321,S622,55+,"Phoenix, USA",Male,36.04,Standard,19.56,No,0
+P4353,Cookbooks,Books,846.03,25,5,432,S760,35-44,"Los Angeles, USA",Non-Binary,29.87,Standard,12.21,No,54
+P1955,Microwave,Home Appliances,1455.28,25,15,95,S255,25-34,"Tokyo, Japan",Male,16.98,Standard,17.85,No,57
+P1791,Jacket,Apparel,1995.39,0,8,97,S268,55+,"Berlin, Germany",Non-Binary,48.23,Standard,2.54,No,94
+P9159,Tablet,Electronics,1208.15,25,10,352,S862,45-54,"Mumbai, India",Non-Binary,14.38,Express,9.08,No,34
+P5136,Heels,Footwear,1310.39,20,8,161,S145,35-44,"Chicago, USA",Male,17.05,Express,3.99,Yes,5
+P8440,Dress,Apparel,1294.43,10,8,229,S447,18-24,"New York, USA",Male,46.49,Express,17.25,No,59
+P3200,Monitor,Electronics,1867.47,20,8,206,S456,45-54,"Tokyo, Japan",Male,3.29,Overnight,18.16,Yes,33
+P8912,Gaming Console,Electronics,631.28,20,5,138,S336,35-44,"New York, USA",Male,2.56,Express,14.54,Yes,77
+P1427,Hiking Shoes,Footwear,1107.03,0,12,209,S448,18-24,"Toronto, Canada",Female,24.48,Standard,5.31,No,45
+P7444,Heels,Footwear,743.13,25,12,88,S269,35-44,"Los Angeles, USA",Non-Binary,17.23,Standard,13.73,Yes,42
+P2200,Vacuum Cleaner,Home Appliances,1315.68,20,12,62,S612,18-24,"Dubai, UAE",Male,12.86,Overnight,15.35,No,57
+P7012,Heels,Footwear,1157.87,5,5,424,S731,55+,"Chicago, USA",Female,47.51,Express,13.43,No,20
+P7528,Monitor,Electronics,218.94,0,5,123,S207,35-44,"Paris, France",Non-Binary,29.4,Standard,16.69,Yes,74
+P8219,Formal Shoes,Footwear,1306.29,15,10,467,S765,35-44,"Dubai, UAE",Male,8.15,Standard,19.05,No,58
+P6066,Cookbooks,Books,1495.68,5,15,380,S966,25-34,"Toronto, Canada",Non-Binary,35.62,Standard,17.73,No,51
+P4534,Textbooks,Books,1431.43,15,8,124,S861,25-34,"New York, USA",Female,16.35,Express,1.54,No,83
+P4563,Boots,Footwear,1039.05,15,5,422,S487,18-24,"Tokyo, Japan",Non-Binary,28.32,Standard,17.97,No,7
+P7024,Jacket,Apparel,1144.6,10,15,471,S900,18-24,"Dubai, UAE",Female,6.06,Overnight,3.19,No,28
+P7419,Fiction,Books,871.7,25,12,388,S506,25-34,"Mumbai, India",Non-Binary,15.1,Overnight,17.94,Yes,22
+P6071,Textbooks,Books,1541.86,20,10,82,S341,55+,"Dubai, UAE",Male,23.77,Overnight,4.8,Yes,96
+P3596,Skirt,Apparel,1953.06,20,8,0,S665,25-34,"Paris, France",Male,42.01,Overnight,14.31,No,55
+P1853,Sandals,Footwear,807.71,15,10,431,S436,55+,"Sydney, Australia",Non-Binary,43.26,Standard,18.76,Yes,76
+P8066,Camera,Electronics,1093.11,25,15,305,S794,45-54,"Mumbai, India",Non-Binary,35.6,Express,2.1,No,37
+P5653,Refrigerator,Home Appliances,1812.17,0,12,461,S476,55+,"Los Angeles, USA",Non-Binary,38.79,Express,10.94,Yes,69
+P2115,Sandals,Footwear,799.79,10,8,336,S102,25-34,"Cape Town, South Africa",Female,36.6,Standard,10.57,No,19
+P3319,Vacuum Cleaner,Home Appliances,856.58,5,10,27,S837,18-24,"Sydney, Australia",Female,8.22,Overnight,11.8,No,56
+P6547,Boots,Footwear,246.39,25,10,128,S930,55+,"London, UK",Female,2.79,Standard,8.78,Yes,65
+P7224,Gaming Console,Electronics,781.38,25,8,246,S530,55+,"Toronto, Canada",Non-Binary,2.41,Overnight,2.2,Yes,53
+P5659,Comics,Books,727.45,5,8,301,S556,55+,"Sydney, Australia",Male,46.55,Overnight,15.5,No,66
+P2705,Jeans,Apparel,802.12,20,10,17,S742,55+,"New York, USA",Female,34.48,Standard,1.77,Yes,56
+P6485,Sweater,Apparel,1433.84,5,10,13,S751,35-44,"Dubai, UAE",Female,33.38,Overnight,15.78,No,36
+P8223,Air Conditioner,Home Appliances,1770.57,0,15,22,S728,55+,"Mumbai, India",Female,23.17,Express,2.38,No,23
+P6155,Slippers,Footwear,928.02,10,10,349,S682,18-24,"Berlin, Germany",Non-Binary,17.79,Overnight,18.16,No,5
+P2624,Non-Fiction,Books,966.11,5,15,464,S926,18-24,"Los Angeles, USA",Male,1.89,Standard,4.48,No,9
+P8091,Comics,Books,1228.97,10,8,352,S350,25-34,"Tokyo, Japan",Female,20.98,Overnight,15.1,No,21
+P2254,Formal Shoes,Footwear,1213.47,0,8,282,S928,45-54,"Toronto, Canada",Non-Binary,45.28,Express,19.84,Yes,78
+P9257,Socks,Apparel,50.68,10,15,372,S918,55+,"London, UK",Female,22.67,Express,18.97,Yes,11
+P7778,Tablet,Electronics,1238.22,10,8,171,S946,35-44,"Sydney, Australia",Male,39.91,Overnight,15.93,No,39
+P5007,Slippers,Footwear,479.78,25,5,356,S238,35-44,"Dubai, UAE",Female,49.89,Overnight,8.98,Yes,12
+P1067,Camera,Electronics,203.21,0,8,346,S817,55+,"Los Angeles, USA",Non-Binary,5.05,Standard,15.09,No,22
+P1264,Tablet,Electronics,880.49,25,5,400,S483,35-44,"Mumbai, India",Female,43.92,Standard,6.69,No,72
+P7326,T-shirt,Apparel,434.58,25,12,173,S416,35-44,"Houston, USA",Female,1.24,Express,15.7,No,96
+P5122,Magazines,Books,1756.34,25,10,52,S303,18-24,"Phoenix, USA",Non-Binary,21.3,Express,15.86,Yes,26
+P2115,Cookbooks,Books,496.41,20,10,12,S384,55+,"Mumbai, India",Male,1.46,Standard,10.94,Yes,43
+P6741,Microwave,Home Appliances,798.01,15,10,345,S686,25-34,"Phoenix, USA",Non-Binary,14.98,Express,6.0,No,46
+P7749,Formal Shoes,Footwear,803.29,20,5,466,S416,25-34,"Berlin, Germany",Male,22.39,Standard,4.42,No,88
+P6026,Flats,Footwear,1867.54,15,8,349,S174,35-44,"Phoenix, USA",Female,28.2,Overnight,18.01,No,7
+P8353,Blender,Home Appliances,206.08,15,10,30,S753,55+,"Cape Town, South Africa",Male,45.01,Express,3.85,Yes,46
+P7282,Camera,Electronics,1094.5,15,8,20,S775,18-24,"Dubai, UAE",Female,42.39,Express,16.89,No,44
+P6262,Washing Machine,Home Appliances,434.0,5,12,136,S121,35-44,"Los Angeles, USA",Male,43.19,Overnight,12.41,No,74
+P9131,Biographies,Books,1972.23,20,10,411,S343,18-24,"Tokyo, Japan",Male,48.93,Express,4.75,Yes,72
+P6602,Biographies,Books,406.82,5,15,436,S875,45-54,"Mumbai, India",Non-Binary,42.12,Overnight,2.32,No,22
+P1858,Speaker,Electronics,412.92,15,5,441,S164,45-54,Singapore,Non-Binary,31.37,Express,10.39,No,87
+P4550,Heels,Footwear,587.49,0,12,16,S397,45-54,"Dubai, UAE",Non-Binary,20.99,Express,17.84,Yes,71
+P1442,Heels,Footwear,1029.01,0,5,174,S978,45-54,"Sydney, Australia",Female,38.72,Standard,1.39,Yes,42
+P5397,Shirt,Apparel,1690.59,5,10,168,S647,55+,"Mumbai, India",Non-Binary,33.12,Express,13.96,No,77
+P7819,Sweater,Apparel,80.35,5,15,75,S135,45-54,"Tokyo, Japan",Male,19.91,Overnight,18.76,No,73
+P8883,Flats,Footwear,623.1,10,10,460,S458,55+,"Chicago, USA",Female,26.98,Overnight,16.66,No,18
+P2368,Sandals,Footwear,1516.48,15,15,475,S727,25-34,"Phoenix, USA",Female,44.5,Express,6.25,Yes,31
+P6227,Toaster,Home Appliances,1221.56,20,15,203,S290,35-44,"Phoenix, USA",Non-Binary,20.73,Overnight,2.5,No,74
+P2277,Dress,Apparel,1737.33,25,15,65,S754,35-44,"Berlin, Germany",Male,44.37,Express,15.74,Yes,16
+P7733,Jeans,Apparel,1791.44,10,5,274,S476,35-44,"Berlin, Germany",Female,47.71,Standard,16.64,Yes,59
+P5016,Microwave,Home Appliances,295.79,5,5,439,S253,18-24,"Paris, France",Female,41.09,Standard,17.13,No,34
+P2242,Blender,Home Appliances,442.48,10,8,226,S292,55+,"New York, USA",Female,3.85,Standard,6.78,Yes,75
+P7168,Formal Shoes,Footwear,1804.19,25,5,126,S673,55+,"Houston, USA",Male,26.18,Standard,6.53,No,30
+P2748,Hiking Shoes,Footwear,419.13,0,12,141,S937,18-24,"New York, USA",Non-Binary,31.75,Standard,18.22,Yes,32
+P3514,Gaming Console,Electronics,1162.25,15,10,24,S769,35-44,"Los Angeles, USA",Male,6.31,Overnight,13.64,Yes,3
+P1264,Vacuum Cleaner,Home Appliances,338.94,10,12,293,S427,55+,"Sydney, Australia",Female,5.95,Overnight,10.7,Yes,66
+P5402,Smartwatch,Electronics,1619.8,0,10,379,S232,35-44,"Chicago, USA",Non-Binary,27.22,Overnight,7.08,No,81
+P2549,Skirt,Apparel,47.73,5,12,199,S913,25-34,"Cape Town, South Africa",Female,10.92,Express,3.68,Yes,6
+P8807,Refrigerator,Home Appliances,1657.41,15,10,304,S562,18-24,"London, UK",Non-Binary,25.47,Standard,8.78,No,90
+P4594,Toaster,Home Appliances,1370.8,0,10,483,S967,25-34,"Chicago, USA",Male,13.83,Standard,11.6,No,26
+P5766,Fiction,Books,1727.82,15,10,26,S412,45-54,"New York, USA",Female,21.66,Overnight,8.79,Yes,32
+P9097,Speaker,Electronics,1740.08,0,8,170,S185,18-24,"Berlin, Germany",Non-Binary,31.51,Standard,1.17,Yes,43
+P6504,Cookbooks,Books,1164.75,20,12,217,S226,25-34,"Mumbai, India",Male,9.56,Express,1.14,Yes,30
+P6780,Sandals,Footwear,77.4,0,15,409,S121,18-24,"Dubai, UAE",Female,35.09,Express,8.63,No,31
+P7981,Blender,Home Appliances,1172.91,25,10,254,S361,55+,"Cape Town, South Africa",Non-Binary,10.83,Overnight,18.89,Yes,91
+P6368,Fiction,Books,1052.02,25,15,253,S906,35-44,"Berlin, Germany",Non-Binary,27.81,Express,4.74,Yes,86
+P8185,Slippers,Footwear,1342.01,0,15,192,S955,55+,"Berlin, Germany",Female,5.14,Standard,19.17,No,42
+P2003,Heels,Footwear,258.06,5,8,126,S528,18-24,"Dubai, UAE",Female,32.31,Overnight,8.46,Yes,90
+P5582,Sandals,Footwear,1927.22,10,8,442,S883,45-54,"Sydney, Australia",Non-Binary,34.98,Standard,2.57,Yes,79
+P9495,Fiction,Books,1723.04,25,5,2,S775,25-34,"Phoenix, USA",Male,20.1,Express,18.62,No,37
+P6461,Tablet,Electronics,1307.99,20,5,251,S743,25-34,"Houston, USA",Male,30.23,Express,6.44,No,28
+P9507,Blender,Home Appliances,1767.59,15,8,1,S344,55+,"Los Angeles, USA",Female,32.77,Express,3.28,No,79
+P3863,Slippers,Footwear,1708.02,25,10,263,S991,25-34,"Los Angeles, USA",Female,8.98,Express,8.8,Yes,86
+P4306,Camera,Electronics,1484.91,0,8,427,S137,45-54,"Mumbai, India",Male,38.75,Overnight,4.53,Yes,27
+P4726,Textbooks,Books,1703.95,5,15,343,S308,35-44,"Berlin, Germany",Non-Binary,17.45,Standard,13.05,Yes,80
+P7665,Slippers,Footwear,1221.17,25,12,464,S147,35-44,"New York, USA",Male,32.49,Overnight,3.12,No,2
+P3016,Washing Machine,Home Appliances,418.86,0,10,8,S119,18-24,"Tokyo, Japan",Non-Binary,39.66,Standard,3.23,Yes,30
+P7887,Blender,Home Appliances,318.11,0,8,177,S259,18-24,"New York, USA",Male,14.94,Express,4.6,No,25
+P4951,Washing Machine,Home Appliances,1188.96,10,5,357,S760,45-54,"Cape Town, South Africa",Non-Binary,39.31,Express,12.92,Yes,41
+P6951,Laptop,Electronics,1045.69,25,8,246,S307,18-24,"Houston, USA",Male,27.94,Express,19.53,No,72
+P5286,Magazines,Books,268.08,0,15,375,S295,35-44,"Cape Town, South Africa",Male,28.81,Overnight,1.33,Yes,20
+P7190,Vacuum Cleaner,Home Appliances,601.73,0,12,464,S756,25-34,"New York, USA",Male,48.92,Overnight,19.82,Yes,32
+P7568,Socks,Apparel,1827.55,15,5,190,S862,35-44,"Sydney, Australia",Female,11.5,Standard,16.13,No,12
+P2529,Flats,Footwear,467.41,5,8,421,S822,18-24,"Berlin, Germany",Male,45.16,Express,12.83,No,23
+P6412,Textbooks,Books,631.66,0,15,208,S528,45-54,"Sydney, Australia",Male,17.51,Standard,6.2,No,60
+P4424,Hiking Shoes,Footwear,1371.43,10,12,481,S462,35-44,"Cape Town, South Africa",Female,6.49,Overnight,8.33,Yes,88
+P4269,Heels,Footwear,832.41,15,10,420,S939,55+,"Chicago, USA",Male,40.37,Standard,6.84,No,88
+P6047,Gaming Console,Electronics,23.31,20,12,203,S228,25-34,"Tokyo, Japan",Male,15.82,Express,12.1,Yes,82
+P2519,Hiking Shoes,Footwear,1656.29,0,12,212,S114,45-54,"Toronto, Canada",Male,27.89,Standard,19.83,Yes,40
+P2830,Shorts,Apparel,1032.44,15,12,496,S555,55+,"Paris, France",Male,26.33,Express,14.5,Yes,92
+P7585,Smartwatch,Electronics,233.49,0,12,13,S354,45-54,"Tokyo, Japan",Male,44.4,Express,6.08,No,87
+P6412,Magazines,Books,1647.49,10,5,180,S884,25-34,"Mumbai, India",Male,8.59,Standard,15.67,No,90
+P4763,Fiction,Books,546.75,20,5,382,S560,45-54,"Dubai, UAE",Male,19.67,Express,2.42,Yes,7
+P4484,Toaster,Home Appliances,865.72,5,5,265,S856,18-24,"Toronto, Canada",Female,29.17,Overnight,16.94,Yes,2
+P1956,Graphic Novels,Books,411.11,25,12,325,S791,35-44,"New York, USA",Non-Binary,6.53,Overnight,8.94,Yes,58
+P4725,Magazines,Books,1385.27,20,15,488,S515,55+,"Dubai, UAE",Non-Binary,41.35,Overnight,4.65,Yes,82
+P3308,Smartphone,Electronics,956.75,20,15,258,S961,18-24,"Berlin, Germany",Female,31.22,Express,17.67,Yes,30
+P5882,Blender,Home Appliances,825.51,25,12,159,S869,55+,"Tokyo, Japan",Male,34.16,Standard,8.22,No,91
+P7297,Headphones,Electronics,954.58,15,15,119,S960,55+,"Chicago, USA",Male,33.92,Express,5.89,No,84
+P8814,Microwave,Home Appliances,479.35,20,8,487,S537,18-24,"New York, USA",Female,48.74,Overnight,8.23,No,8
+P6266,Dishwasher,Home Appliances,824.79,10,8,41,S936,25-34,"Paris, France",Female,35.57,Standard,12.42,Yes,6
+P6769,Skirt,Apparel,266.37,0,8,392,S783,25-34,"Sydney, Australia",Female,8.4,Overnight,9.4,Yes,93
+P3542,Air Conditioner,Home Appliances,520.34,15,8,38,S589,25-34,"Phoenix, USA",Male,1.76,Overnight,9.37,Yes,93
+P5401,Flats,Footwear,939.59,0,5,350,S846,55+,"Cape Town, South Africa",Male,38.66,Overnight,2.76,Yes,38
+P3498,Laptop,Electronics,392.54,10,5,204,S646,55+,"Berlin, Germany",Male,19.84,Standard,5.41,Yes,44
+P6347,Graphic Novels,Books,1381.67,5,5,312,S953,45-54,"Toronto, Canada",Female,28.03,Express,16.15,Yes,95
+P4114,Washing Machine,Home Appliances,1900.92,0,15,436,S778,45-54,"Paris, France",Male,1.42,Standard,16.57,Yes,72
+P2075,Heels,Footwear,550.89,20,10,500,S256,25-34,"New York, USA",Non-Binary,33.6,Standard,4.25,No,23
+P4341,Flats,Footwear,320.29,0,12,10,S234,55+,"Phoenix, USA",Male,17.38,Express,11.75,No,47
+P7843,Laptop,Electronics,65.34,0,15,4,S260,55+,"Houston, USA",Female,18.14,Express,13.31,No,29
+P1285,Jeans,Apparel,1439.57,10,12,9,S483,18-24,"Paris, France",Non-Binary,3.62,Overnight,2.96,No,49
+P5872,Hiking Shoes,Footwear,490.47,10,5,14,S739,45-54,"Houston, USA",Female,20.78,Overnight,17.13,Yes,64
+P6374,Washing Machine,Home Appliances,172.82,20,10,214,S114,25-34,"Mumbai, India",Female,44.26,Express,2.93,Yes,96
+P8983,Toaster,Home Appliances,1969.4,15,5,101,S363,25-34,"Cape Town, South Africa",Male,1.73,Standard,1.44,No,91
+P6994,Hiking Shoes,Footwear,1435.71,15,10,478,S168,25-34,"Dubai, UAE",Male,13.91,Express,14.3,Yes,98
+P6812,Monitor,Electronics,1251.79,10,12,477,S692,55+,"Dubai, UAE",Female,47.46,Standard,16.74,Yes,33
+P7115,Heels,Footwear,1630.74,0,12,45,S967,55+,"Los Angeles, USA",Female,24.54,Express,16.63,Yes,33
+P1129,Shorts,Apparel,1417.34,15,10,111,S842,55+,"London, UK",Female,25.81,Overnight,7.89,Yes,3
+P7882,Magazines,Books,1932.19,15,5,75,S191,25-34,"Cape Town, South Africa",Female,44.59,Standard,18.93,No,25
+P5265,Biographies,Books,522.44,10,10,463,S395,18-24,"Paris, France",Non-Binary,28.38,Overnight,3.02,Yes,77
+P4316,Headphones,Electronics,1216.61,0,8,134,S278,55+,"Toronto, Canada",Male,44.07,Standard,17.59,Yes,14
+P1002,Socks,Apparel,224.48,15,5,460,S536,55+,"Tokyo, Japan",Female,21.28,Express,14.18,Yes,30
+P9089,Toaster,Home Appliances,1624.49,5,8,338,S665,25-34,"Sydney, Australia",Non-Binary,7.06,Overnight,8.59,No,25
+P8188,Formal Shoes,Footwear,1074.0,25,12,401,S351,35-44,"Berlin, Germany",Non-Binary,17.38,Overnight,10.25,No,82
+P4738,Smartphone,Electronics,611.48,5,8,491,S473,55+,"Tokyo, Japan",Non-Binary,38.49,Standard,9.94,No,94
+P1562,Boots,Footwear,881.14,15,8,38,S276,18-24,"Chicago, USA",Non-Binary,14.9,Express,3.7,No,51
+P5946,Fiction,Books,1936.75,20,8,41,S458,35-44,"Cape Town, South Africa",Female,23.74,Standard,3.65,No,80
+P4916,Microwave,Home Appliances,1972.53,15,15,357,S474,35-44,"Sydney, Australia",Female,24.17,Standard,13.67,No,7
+P2557,Washing Machine,Home Appliances,824.79,5,10,217,S954,25-34,"Chicago, USA",Male,20.67,Express,15.67,No,82
+P1779,Monitor,Electronics,1207.34,5,10,265,S362,55+,"Houston, USA",Male,42.07,Express,17.6,No,44
+P2340,Laptop,Electronics,1097.98,20,12,342,S468,18-24,"New York, USA",Non-Binary,39.59,Standard,11.41,No,80
+P4697,Laptop,Electronics,1834.4,20,12,90,S531,25-34,"Paris, France",Male,30.07,Express,12.36,No,20
+P1977,Blender,Home Appliances,567.96,5,5,56,S548,35-44,"Sydney, Australia",Non-Binary,1.32,Standard,17.68,Yes,3
+P6464,Refrigerator,Home Appliances,144.66,20,5,381,S930,45-54,"Paris, France",Male,4.25,Overnight,3.39,No,40
+P3479,Dishwasher,Home Appliances,1513.78,25,10,292,S811,18-24,Singapore,Female,10.91,Standard,18.17,Yes,8
+P7353,Formal Shoes,Footwear,1551.52,10,15,329,S985,25-34,"Mumbai, India",Male,38.0,Standard,3.96,No,59
+P1661,Biographies,Books,442.9,10,12,486,S494,55+,"Chicago, USA",Male,24.03,Express,2.83,No,65
+P6494,Sandals,Footwear,133.66,25,12,21,S377,55+,"Houston, USA",Non-Binary,12.63,Express,9.3,Yes,41
+P6701,Hiking Shoes,Footwear,464.16,0,8,307,S537,18-24,"Toronto, Canada",Female,28.6,Standard,4.68,Yes,75
+P1096,Biographies,Books,1022.94,15,10,425,S782,25-34,"London, UK",Non-Binary,41.74,Express,6.24,No,3
+P9871,Vacuum Cleaner,Home Appliances,170.8,5,8,309,S435,18-24,"Phoenix, USA",Non-Binary,0.48,Express,3.25,No,91
+P8287,Toaster,Home Appliances,416.37,20,10,451,S420,18-24,"Los Angeles, USA",Female,35.96,Standard,7.14,Yes,15
+P9158,Headphones,Electronics,1151.06,5,8,436,S178,25-34,"New York, USA",Male,49.72,Standard,15.88,No,78
+P4085,Dress,Apparel,1059.5,15,10,207,S335,55+,"Sydney, Australia",Non-Binary,23.19,Overnight,6.63,Yes,3
+P6957,Speaker,Electronics,1022.04,10,8,416,S239,18-24,"Toronto, Canada",Female,3.44,Express,1.54,Yes,21
+P8166,Magazines,Books,738.68,0,5,12,S298,35-44,"Dubai, UAE",Female,32.49,Express,4.94,No,21
+P7746,Hiking Shoes,Footwear,1613.65,0,12,219,S396,45-54,"Cape Town, South Africa",Male,43.27,Overnight,1.64,Yes,88
+P1710,Monitor,Electronics,1849.38,25,5,2,S475,18-24,"Sydney, Australia",Male,34.25,Express,6.82,No,44
+P3458,Gaming Console,Electronics,1396.65,5,8,296,S404,25-34,"Tokyo, Japan",Male,2.33,Overnight,10.94,Yes,46
+P3941,Vacuum Cleaner,Home Appliances,117.51,15,12,10,S699,18-24,Singapore,Non-Binary,44.4,Express,1.53,No,18
+P4232,Vacuum Cleaner,Home Appliances,286.52,5,12,310,S766,25-34,"Phoenix, USA",Male,24.93,Overnight,11.63,Yes,74
+P5001,Washing Machine,Home Appliances,436.92,0,5,279,S214,25-34,"Phoenix, USA",Non-Binary,17.85,Express,11.68,No,97
+P4631,Tablet,Electronics,391.76,15,8,240,S285,25-34,"London, UK",Female,31.16,Express,14.05,No,86
+P5670,Sweater,Apparel,888.71,0,15,320,S594,25-34,"Paris, France",Male,36.96,Standard,5.1,Yes,1
+P3424,Sneakers,Footwear,447.54,15,15,321,S794,25-34,"Phoenix, USA",Female,47.98,Standard,3.92,Yes,55
+P2397,Flats,Footwear,538.36,25,5,247,S434,25-34,"Paris, France",Non-Binary,39.65,Standard,11.96,No,69
+P3784,Magazines,Books,665.26,0,10,85,S854,45-54,"Los Angeles, USA",Male,45.03,Overnight,11.64,No,66
+P5281,Skirt,Apparel,363.23,15,10,432,S626,18-24,Singapore,Male,6.55,Overnight,19.21,Yes,42
+P9291,Toaster,Home Appliances,1194.6,5,12,410,S181,25-34,"Phoenix, USA",Male,43.66,Express,9.27,Yes,14
+P4604,Speaker,Electronics,790.66,20,12,114,S516,18-24,"Tokyo, Japan",Male,11.34,Express,8.11,No,97
+P4421,Slippers,Footwear,653.16,5,15,199,S268,35-44,"Sydney, Australia",Non-Binary,46.77,Express,9.73,No,35
+P2986,Speaker,Electronics,880.06,15,15,43,S194,55+,"Toronto, Canada",Male,26.0,Standard,7.76,Yes,10
+P4397,Sneakers,Footwear,367.9,20,12,32,S314,25-34,"Sydney, Australia",Female,6.97,Express,5.39,No,93
+P8052,Skirt,Apparel,1044.47,20,12,65,S294,18-24,Singapore,Non-Binary,48.24,Express,3.25,Yes,41
+P5313,T-shirt,Apparel,1490.93,10,12,141,S920,45-54,"Chicago, USA",Non-Binary,45.18,Standard,15.3,No,34
+P3226,Non-Fiction,Books,1844.48,10,15,215,S481,25-34,"Houston, USA",Male,2.07,Standard,7.74,Yes,78
+P6500,Camera,Electronics,385.99,15,8,22,S285,18-24,"Paris, France",Male,10.68,Overnight,5.82,No,5
+P7242,Camera,Electronics,713.48,25,5,70,S289,45-54,"Toronto, Canada",Non-Binary,48.44,Overnight,3.94,Yes,73
+P5837,Smartwatch,Electronics,1769.02,5,5,192,S494,45-54,"Paris, France",Non-Binary,9.16,Standard,1.81,No,82
+P3842,Toaster,Home Appliances,779.72,25,10,352,S716,45-54,"London, UK",Non-Binary,15.05,Express,15.47,No,85
+P7618,Jacket,Apparel,472.9,5,5,85,S149,35-44,"Houston, USA",Male,23.32,Standard,15.52,No,61
+P7168,Dishwasher,Home Appliances,1598.39,10,15,254,S195,45-54,"Phoenix, USA",Female,29.61,Overnight,17.2,No,60
+P6469,Non-Fiction,Books,675.99,20,12,131,S781,35-44,"Cape Town, South Africa",Female,49.27,Overnight,11.37,No,30
+P4580,Vacuum Cleaner,Home Appliances,1912.29,20,12,30,S100,25-34,"Sydney, Australia",Non-Binary,18.61,Standard,10.46,Yes,94
+P8053,Jacket,Apparel,1545.98,0,8,177,S492,55+,"Cape Town, South Africa",Male,8.04,Overnight,16.87,No,78
+P1159,Slippers,Footwear,629.06,25,15,312,S128,35-44,"Dubai, UAE",Male,15.74,Overnight,1.36,Yes,35
+P3116,Graphic Novels,Books,33.62,10,8,154,S572,55+,"New York, USA",Non-Binary,9.62,Standard,18.83,No,18
+P7556,Biographies,Books,1586.21,25,10,65,S135,45-54,"Houston, USA",Non-Binary,31.93,Overnight,11.22,Yes,20
+P2086,Shirt,Apparel,1799.83,10,5,141,S445,35-44,"New York, USA",Male,16.59,Express,6.84,No,93
+P2616,Sandals,Footwear,1265.23,10,8,254,S148,45-54,"Paris, France",Male,30.32,Standard,19.01,No,53
+P8512,Heels,Footwear,1598.02,20,12,329,S773,45-54,"Sydney, Australia",Male,40.38,Overnight,7.19,No,7
+P9623,Textbooks,Books,674.39,15,8,231,S917,35-44,"Dubai, UAE",Female,45.46,Standard,15.89,Yes,82
+P8716,Vacuum Cleaner,Home Appliances,561.22,0,12,336,S172,18-24,"Cape Town, South Africa",Female,3.52,Express,6.71,No,39
+P8103,Fiction,Books,1644.45,0,15,364,S598,45-54,"Toronto, Canada",Female,41.75,Express,12.26,No,55
+P8604,Air Conditioner,Home Appliances,719.39,20,12,207,S454,55+,"Mumbai, India",Female,31.36,Overnight,9.87,No,34
+P7115,Camera,Electronics,221.75,20,5,237,S883,18-24,"Sydney, Australia",Non-Binary,20.53,Overnight,4.38,Yes,98
+P2299,Shirt,Apparel,294.59,25,10,487,S487,35-44,"Dubai, UAE",Female,5.49,Standard,11.55,Yes,61
+P1465,Speaker,Electronics,1931.33,0,12,278,S675,25-34,"Berlin, Germany",Female,12.7,Overnight,19.93,Yes,74
+P8501,Camera,Electronics,1832.25,20,15,175,S751,55+,"Houston, USA",Non-Binary,39.46,Express,7.13,No,40
+P1002,Formal Shoes,Footwear,508.58,20,10,18,S114,55+,"London, UK",Female,42.72,Express,12.62,Yes,80
+P2325,T-shirt,Apparel,1789.07,20,5,473,S124,18-24,"Sydney, Australia",Male,6.21,Overnight,14.17,Yes,10
+P6526,Flats,Footwear,23.83,25,8,100,S591,45-54,"Toronto, Canada",Female,45.37,Standard,2.3,Yes,80
+P7823,Non-Fiction,Books,1399.52,10,10,180,S491,25-34,"Chicago, USA",Male,41.37,Standard,4.57,Yes,40
+P5423,Cookbooks,Books,42.84,10,12,478,S173,25-34,"London, UK",Male,37.9,Overnight,4.11,Yes,77
+P7990,Socks,Apparel,598.97,20,15,487,S606,55+,"Phoenix, USA",Non-Binary,39.9,Express,4.53,No,16
+P8721,Gaming Console,Electronics,105.77,15,8,124,S393,55+,"Sydney, Australia",Non-Binary,29.96,Overnight,15.0,Yes,34
+P3077,Sandals,Footwear,979.87,15,5,217,S713,25-34,"Sydney, Australia",Female,9.42,Overnight,18.84,Yes,15
+P9118,Smartwatch,Electronics,1351.91,0,10,229,S659,55+,"Cape Town, South Africa",Male,29.82,Standard,16.23,No,54
+P4506,Magazines,Books,1174.98,10,15,441,S558,18-24,"Houston, USA",Male,0.34,Express,1.49,Yes,69
+P3540,Formal Shoes,Footwear,1643.64,5,15,309,S910,45-54,"Phoenix, USA",Female,40.81,Overnight,7.24,Yes,22
+P4072,Blender,Home Appliances,1697.18,25,10,187,S341,25-34,"Paris, France",Non-Binary,14.67,Overnight,1.82,Yes,99
+P9555,Smartphone,Electronics,32.59,10,8,168,S237,18-24,"Dubai, UAE",Non-Binary,20.56,Standard,6.49,No,92
+P1171,Monitor,Electronics,1821.76,0,8,49,S603,35-44,"Dubai, UAE",Non-Binary,13.1,Overnight,19.6,No,47
+P4644,Socks,Apparel,1948.53,25,15,449,S904,45-54,"Dubai, UAE",Female,44.04,Standard,6.91,Yes,1
+P9055,Jeans,Apparel,1040.36,20,10,424,S947,55+,Singapore,Non-Binary,48.74,Standard,16.56,No,95
+P4461,Biographies,Books,1740.37,0,5,470,S732,25-34,"Toronto, Canada",Male,6.47,Standard,5.23,Yes,48
+P1426,Running Shoes,Footwear,1815.73,25,15,143,S916,18-24,"Tokyo, Japan",Male,17.44,Standard,1.86,No,73
+P2610,Laptop,Electronics,221.17,5,15,119,S578,25-34,"Houston, USA",Non-Binary,41.72,Express,9.51,No,49
+P8008,Camera,Electronics,1437.17,20,5,79,S905,25-34,"London, UK",Female,49.7,Overnight,9.36,No,7
+P5189,Hiking Shoes,Footwear,416.46,25,5,119,S642,35-44,"Dubai, UAE",Male,41.6,Overnight,19.8,Yes,21
+P4517,Dishwasher,Home Appliances,1419.85,25,15,282,S306,45-54,"Phoenix, USA",Non-Binary,31.89,Standard,14.56,No,74
+P2314,Hiking Shoes,Footwear,1509.26,25,5,258,S993,55+,"Mumbai, India",Female,27.46,Overnight,15.79,No,99
+P3320,Hiking Shoes,Footwear,1834.37,25,5,262,S901,45-54,"New York, USA",Non-Binary,22.09,Overnight,11.49,Yes,54
+P5483,Flats,Footwear,252.78,10,5,466,S404,55+,"Cape Town, South Africa",Male,23.03,Express,15.09,Yes,2
+P8816,Jacket,Apparel,1765.53,25,5,91,S751,55+,"Houston, USA",Female,38.02,Standard,2.08,Yes,62
+P4732,Vacuum Cleaner,Home Appliances,1107.51,20,10,25,S586,18-24,"Sydney, Australia",Non-Binary,35.92,Overnight,5.06,Yes,74
+P9935,Headphones,Electronics,203.73,10,12,218,S926,55+,"Cape Town, South Africa",Non-Binary,41.66,Overnight,7.66,No,39
+P2178,Dress,Apparel,1572.53,25,15,362,S414,25-34,"Chicago, USA",Non-Binary,3.69,Standard,14.02,Yes,6
+P7704,Skirt,Apparel,1708.86,5,8,40,S403,18-24,"Sydney, Australia",Male,34.21,Overnight,3.82,No,31
+P2344,Heels,Footwear,916.11,25,10,115,S383,55+,"New York, USA",Non-Binary,1.15,Standard,16.03,No,79
+P1164,Cookbooks,Books,457.34,10,5,232,S984,25-34,"Paris, France",Male,6.32,Overnight,2.72,No,42
+P6315,Smartwatch,Electronics,1379.38,15,10,434,S618,55+,"Dubai, UAE",Non-Binary,22.25,Express,15.19,No,95
+P1988,Speaker,Electronics,1503.83,20,5,164,S661,25-34,"Paris, France",Male,31.94,Overnight,12.56,No,39
+P9472,Hiking Shoes,Footwear,305.87,15,10,217,S433,45-54,"New York, USA",Non-Binary,17.66,Overnight,14.88,Yes,83
+P2273,Dishwasher,Home Appliances,1246.89,25,8,45,S625,45-54,Singapore,Male,14.46,Overnight,7.95,No,79
+P9537,Sneakers,Footwear,448.89,20,10,234,S989,18-24,"Mumbai, India",Male,0.2,Overnight,14.57,No,14
+P4814,Textbooks,Books,1173.9,20,5,73,S603,25-34,"Houston, USA",Female,27.4,Overnight,2.42,No,94
+P1149,Vacuum Cleaner,Home Appliances,1939.93,15,10,210,S726,45-54,"Toronto, Canada",Non-Binary,43.79,Standard,10.04,No,48
+P5852,Smartwatch,Electronics,1343.74,15,5,244,S704,18-24,"Toronto, Canada",Female,11.47,Overnight,10.97,No,8
+P7996,Laptop,Electronics,111.57,25,8,68,S707,25-34,"Los Angeles, USA",Non-Binary,48.02,Overnight,4.75,Yes,44
+P7223,Fiction,Books,1152.87,10,15,155,S401,35-44,"Berlin, Germany",Male,16.36,Overnight,7.86,No,54
+P8318,Socks,Apparel,800.93,15,8,220,S456,55+,"Sydney, Australia",Male,12.21,Standard,5.2,Yes,27
+P9540,Socks,Apparel,811.87,15,15,266,S848,45-54,Singapore,Female,12.3,Standard,15.04,Yes,92
+P6549,Dishwasher,Home Appliances,1138.63,5,10,463,S816,45-54,Singapore,Male,9.41,Overnight,12.27,Yes,15
+P4044,Camera,Electronics,131.83,20,10,198,S262,45-54,"London, UK",Male,41.02,Overnight,10.51,Yes,27
+P9765,Headphones,Electronics,77.86,10,12,279,S147,55+,"Sydney, Australia",Male,12.17,Standard,13.01,Yes,90
+P1568,Flats,Footwear,747.9,5,12,184,S536,25-34,"New York, USA",Non-Binary,2.53,Standard,12.17,Yes,36
+P1757,Running Shoes,Footwear,372.9,0,8,414,S244,18-24,"Tokyo, Japan",Male,12.25,Express,2.46,Yes,9
+P4307,Socks,Apparel,697.04,10,8,220,S597,18-24,"Mumbai, India",Male,10.53,Overnight,9.42,No,85
+P7969,Running Shoes,Footwear,865.98,5,15,208,S870,18-24,"Mumbai, India",Female,24.84,Overnight,13.7,No,14
+P2023,Boots,Footwear,463.41,10,12,174,S772,55+,"New York, USA",Female,4.2,Express,8.53,Yes,42
+P2543,Running Shoes,Footwear,668.52,25,10,333,S318,35-44,"New York, USA",Female,19.39,Express,8.66,No,0
+P6733,Shorts,Apparel,1671.04,0,15,253,S557,18-24,"Los Angeles, USA",Male,9.45,Overnight,1.68,Yes,21
+P1191,Air Conditioner,Home Appliances,87.95,20,5,167,S463,35-44,"Los Angeles, USA",Non-Binary,13.14,Express,5.15,No,99
+P2114,Socks,Apparel,520.44,5,8,104,S852,18-24,"Tokyo, Japan",Male,31.49,Standard,17.23,Yes,31
+P4694,Skirt,Apparel,1859.12,0,12,492,S495,18-24,"Chicago, USA",Non-Binary,39.26,Standard,19.66,Yes,100
+P9138,Jacket,Apparel,338.41,25,12,64,S664,55+,Singapore,Male,45.99,Overnight,18.43,Yes,21
+P8760,Fiction,Books,679.89,0,12,493,S638,25-34,"Mumbai, India",Female,12.49,Overnight,1.68,Yes,65
+P7078,Magazines,Books,1067.88,20,12,217,S340,25-34,"Mumbai, India",Female,43.81,Overnight,4.82,Yes,77
+P7287,Sweater,Apparel,1091.51,10,8,176,S995,45-54,"Chicago, USA",Male,0.8,Express,14.45,Yes,99
+P6110,Shorts,Apparel,1552.27,5,12,306,S520,18-24,"Phoenix, USA",Male,30.75,Overnight,9.34,Yes,55
+P6541,Non-Fiction,Books,101.67,15,8,202,S213,55+,Singapore,Female,38.05,Express,14.89,Yes,79
+P6188,Slippers,Footwear,1990.03,0,5,190,S354,18-24,"Tokyo, Japan",Male,36.42,Express,12.26,Yes,71
+P1529,Jacket,Apparel,902.36,20,15,34,S625,35-44,Singapore,Non-Binary,1.71,Express,10.83,No,95
+P4164,Fiction,Books,1541.39,5,12,412,S414,35-44,"Los Angeles, USA",Female,49.27,Express,13.75,Yes,44
+P7988,Toaster,Home Appliances,1281.09,25,10,170,S641,35-44,"Chicago, USA",Male,38.18,Express,9.12,Yes,53
+P5509,Non-Fiction,Books,834.2,15,10,339,S963,18-24,"Toronto, Canada",Male,38.79,Overnight,16.3,Yes,82
+P9243,Heels,Footwear,439.36,0,8,438,S196,35-44,"Chicago, USA",Male,33.65,Overnight,1.04,Yes,99
+P5631,Hiking Shoes,Footwear,227.69,20,10,306,S317,45-54,"Toronto, Canada",Non-Binary,35.89,Express,11.35,Yes,44
+P8944,Vacuum Cleaner,Home Appliances,958.95,10,15,70,S948,25-34,"New York, USA",Male,47.81,Express,11.26,Yes,100
+P9768,Boots,Footwear,142.54,10,10,15,S313,18-24,"Phoenix, USA",Male,20.72,Standard,15.54,No,17
+P6469,Laptop,Electronics,1363.71,15,15,496,S370,35-44,"New York, USA",Non-Binary,0.86,Express,6.58,No,13
+P4090,Headphones,Electronics,872.61,25,15,439,S853,25-34,"Phoenix, USA",Non-Binary,17.36,Standard,19.72,No,77
+P4491,Monitor,Electronics,1370.27,0,10,384,S531,45-54,"New York, USA",Male,39.98,Overnight,6.85,Yes,92
+P1483,Dishwasher,Home Appliances,1982.8,20,5,86,S312,18-24,"Paris, France",Male,14.22,Express,15.07,No,38
+P2518,Comics,Books,887.39,5,12,484,S492,45-54,Singapore,Male,15.41,Standard,14.05,No,41
+P7340,Biographies,Books,211.46,0,12,226,S260,35-44,"New York, USA",Non-Binary,19.79,Standard,1.02,No,57
+P8494,Textbooks,Books,998.96,5,15,132,S843,35-44,Singapore,Female,29.35,Overnight,2.44,Yes,27
+P3767,Monitor,Electronics,226.1,5,10,60,S263,45-54,"Berlin, Germany",Male,39.02,Overnight,3.83,No,53
+P8081,Air Conditioner,Home Appliances,502.24,25,8,328,S639,18-24,"New York, USA",Non-Binary,11.01,Overnight,16.92,Yes,78
+P7571,Jacket,Apparel,12.94,0,5,499,S898,45-54,"New York, USA",Female,15.93,Express,4.58,Yes,49
+P9105,Jeans,Apparel,1559.84,15,8,440,S596,35-44,"Los Angeles, USA",Non-Binary,48.0,Express,6.48,No,46
+P5813,Heels,Footwear,1593.39,5,15,196,S469,55+,"New York, USA",Non-Binary,15.32,Standard,8.33,No,71
+P7447,Hiking Shoes,Footwear,1723.79,15,10,487,S978,25-34,"Mumbai, India",Male,15.92,Express,5.84,Yes,80
+P8618,Laptop,Electronics,666.83,20,10,222,S817,35-44,"Tokyo, Japan",Female,31.07,Overnight,8.4,Yes,13
+P2055,Blender,Home Appliances,768.37,20,5,196,S561,45-54,"London, UK",Female,11.29,Overnight,18.61,Yes,78
+P6213,T-shirt,Apparel,557.47,15,5,216,S745,18-24,"Mumbai, India",Male,31.25,Standard,12.37,Yes,60
+P4118,T-shirt,Apparel,1475.11,20,15,92,S374,55+,"Cape Town, South Africa",Female,34.69,Express,8.14,No,39
+P1984,Dishwasher,Home Appliances,948.19,10,5,5,S125,45-54,"London, UK",Male,14.81,Express,10.28,Yes,53
+P2993,Dress,Apparel,206.69,10,15,3,S615,35-44,"Tokyo, Japan",Non-Binary,46.06,Standard,16.86,Yes,54
+P9573,Laptop,Electronics,681.12,25,10,145,S456,35-44,"Berlin, Germany",Non-Binary,21.37,Overnight,6.81,Yes,20
+P2508,Biographies,Books,1773.18,20,8,157,S856,35-44,"Toronto, Canada",Non-Binary,49.13,Express,13.52,No,49
+P7161,Toaster,Home Appliances,523.38,5,12,450,S533,45-54,"Paris, France",Female,33.02,Overnight,5.95,No,58
+P6560,Smartwatch,Electronics,680.9,15,15,249,S610,18-24,"Houston, USA",Male,36.32,Overnight,8.16,Yes,75
+P3574,Shirt,Apparel,1405.82,10,8,468,S256,55+,"Berlin, Germany",Non-Binary,36.08,Overnight,7.26,No,93
+P5387,Cookbooks,Books,1480.43,20,12,408,S698,35-44,"London, UK",Male,21.8,Overnight,17.5,No,26
+P9839,Fiction,Books,987.74,25,8,468,S511,35-44,"Chicago, USA",Non-Binary,9.66,Express,3.17,No,43
+P7525,Skirt,Apparel,386.5,0,10,226,S671,35-44,"New York, USA",Female,6.69,Express,1.9,No,77
+P3955,Shirt,Apparel,1075.61,15,12,108,S594,45-54,Singapore,Female,35.38,Express,10.21,Yes,83
+P1261,Fiction,Books,1931.59,10,12,461,S218,25-34,"Paris, France",Non-Binary,30.71,Overnight,1.58,Yes,100
+P9671,Dress,Apparel,914.21,5,12,489,S993,45-54,"Paris, France",Female,18.35,Express,5.7,No,63
+P6544,Boots,Footwear,1382.52,15,12,44,S352,35-44,"Chicago, USA",Male,41.28,Express,5.49,No,43
+P9679,Washing Machine,Home Appliances,1801.26,20,10,200,S301,45-54,"Mumbai, India",Male,26.24,Express,15.05,No,62
+P9938,Vacuum Cleaner,Home Appliances,1348.72,20,5,326,S396,35-44,"Los Angeles, USA",Male,16.87,Overnight,5.41,No,68
+P5879,Smartwatch,Electronics,812.85,15,5,466,S941,55+,"Sydney, Australia",Male,28.18,Standard,19.32,Yes,38
+P4121,Magazines,Books,670.18,25,8,417,S160,55+,"Berlin, Germany",Non-Binary,8.06,Express,15.65,No,8
+P6961,Toaster,Home Appliances,1055.88,20,5,374,S555,25-34,"Tokyo, Japan",Male,21.6,Overnight,10.39,No,18
+P1493,Hiking Shoes,Footwear,1614.57,5,5,279,S421,25-34,"Houston, USA",Non-Binary,37.5,Standard,18.02,No,36
+P2257,Skirt,Apparel,1270.9,10,5,61,S285,55+,"Paris, France",Non-Binary,34.81,Overnight,18.51,Yes,7
+P4151,Slippers,Footwear,903.03,25,12,341,S319,18-24,"Los Angeles, USA",Non-Binary,28.22,Standard,15.22,Yes,31
+P9189,Toaster,Home Appliances,1375.05,10,15,30,S187,55+,"Toronto, Canada",Male,10.42,Overnight,6.9,No,21
+P2956,Textbooks,Books,1598.35,25,5,458,S264,55+,"London, UK",Female,16.61,Express,15.99,Yes,17
+P4472,Boots,Footwear,1398.2,10,8,281,S566,25-34,"Sydney, Australia",Non-Binary,44.85,Express,1.7,Yes,78
+P4731,Jeans,Apparel,1643.83,25,5,317,S562,45-54,"Houston, USA",Female,37.11,Overnight,12.78,No,72
+P3408,Sandals,Footwear,839.86,15,12,359,S220,25-34,"Houston, USA",Non-Binary,41.14,Overnight,1.96,Yes,66
+P8219,Monitor,Electronics,64.53,25,12,233,S679,55+,"Mumbai, India",Female,35.25,Overnight,13.07,Yes,38
+P3693,Shorts,Apparel,1042.45,5,8,164,S234,18-24,"Sydney, Australia",Female,48.76,Standard,13.29,No,23
+P7065,Dress,Apparel,797.05,5,15,320,S255,45-54,"Toronto, Canada",Female,13.52,Standard,15.34,Yes,73
+P8825,Comics,Books,1595.48,10,10,224,S948,25-34,"Berlin, Germany",Non-Binary,40.23,Express,16.46,No,85
+P8818,Shirt,Apparel,1481.98,5,10,382,S235,45-54,"New York, USA",Non-Binary,32.19,Standard,8.11,Yes,1
+P1038,Sneakers,Footwear,505.46,15,8,268,S965,25-34,"Mumbai, India",Female,43.25,Standard,17.16,Yes,41
+P4604,Non-Fiction,Books,1250.91,15,15,168,S949,25-34,Singapore,Non-Binary,8.08,Overnight,5.15,No,87
+P7719,Microwave,Home Appliances,1717.96,20,15,316,S268,55+,"Dubai, UAE",Female,36.41,Standard,2.92,No,17
+P2359,Sweater,Apparel,1381.9,10,5,63,S682,18-24,"Tokyo, Japan",Male,16.89,Express,5.2,No,64
+P2945,Toaster,Home Appliances,1384.73,0,15,404,S263,25-34,"Toronto, Canada",Male,24.32,Overnight,10.48,No,36
+P2609,Hiking Shoes,Footwear,1487.07,10,12,214,S254,35-44,Singapore,Female,40.58,Express,18.91,Yes,73
+P7866,Camera,Electronics,1786.88,5,5,374,S331,25-34,"Los Angeles, USA",Non-Binary,16.27,Standard,17.28,Yes,25
+P3750,Sneakers,Footwear,1061.77,5,10,344,S217,35-44,"Los Angeles, USA",Female,18.68,Overnight,9.85,No,4
+P9649,Jeans,Apparel,1276.58,0,5,273,S352,25-34,"Sydney, Australia",Non-Binary,42.56,Standard,1.66,Yes,23
+P6494,Washing Machine,Home Appliances,966.35,0,15,315,S815,55+,"Sydney, Australia",Male,43.01,Overnight,1.43,No,44
+P6330,Slippers,Footwear,812.45,5,12,15,S356,45-54,Singapore,Non-Binary,27.5,Standard,2.32,Yes,84
+P5933,Tablet,Electronics,1850.57,15,8,185,S633,18-24,"Phoenix, USA",Female,28.33,Express,18.98,No,94
+P4154,Blender,Home Appliances,522.59,5,5,14,S878,45-54,"Houston, USA",Female,20.08,Standard,17.17,No,55
+P7092,Speaker,Electronics,1480.71,0,8,228,S685,45-54,"Berlin, Germany",Female,48.64,Express,11.21,No,89
+P7111,Non-Fiction,Books,1996.95,10,8,333,S915,55+,"Los Angeles, USA",Male,15.5,Overnight,5.95,Yes,16
+P8377,Smartphone,Electronics,762.96,25,12,218,S510,45-54,"Dubai, UAE",Male,22.69,Overnight,10.93,Yes,37
+P1344,Skirt,Apparel,365.57,10,5,213,S346,35-44,"Los Angeles, USA",Female,7.02,Standard,7.44,No,8
+P1373,Slippers,Footwear,650.92,20,10,118,S470,18-24,"Los Angeles, USA",Male,16.75,Standard,19.69,No,19
+P4478,Boots,Footwear,1728.37,25,5,140,S259,18-24,"Sydney, Australia",Female,2.99,Express,7.58,Yes,36
+P5569,Boots,Footwear,1946.4,5,12,418,S155,25-34,Singapore,Non-Binary,26.08,Standard,18.14,Yes,97
+P8119,Shirt,Apparel,1176.92,20,12,255,S308,55+,"Mumbai, India",Female,1.73,Express,1.11,Yes,21
+P1054,Flats,Footwear,13.71,20,8,471,S502,45-54,"Dubai, UAE",Male,27.91,Express,4.69,Yes,83
+P3314,Gaming Console,Electronics,295.18,25,8,240,S749,35-44,"Mumbai, India",Non-Binary,33.44,Express,18.28,Yes,69
+P6374,Gaming Console,Electronics,1091.14,15,12,112,S823,45-54,"Los Angeles, USA",Non-Binary,24.01,Overnight,9.15,Yes,29
+P1109,Dress,Apparel,988.67,20,10,349,S409,45-54,"Mumbai, India",Male,48.26,Overnight,18.32,No,76
+P7744,Sweater,Apparel,17.74,0,8,94,S764,18-24,"Dubai, UAE",Male,32.13,Express,15.74,No,85
+P3456,Gaming Console,Electronics,1973.68,10,8,111,S788,18-24,"Sydney, Australia",Non-Binary,35.57,Standard,15.48,No,47
+P6958,Boots,Footwear,75.33,10,5,187,S995,55+,"Los Angeles, USA",Male,36.93,Standard,3.73,Yes,86
+P1998,Tablet,Electronics,1680.18,5,5,158,S549,18-24,"Cape Town, South Africa",Male,0.09,Express,10.72,No,5
+P4126,Toaster,Home Appliances,1254.41,25,12,236,S584,45-54,"Berlin, Germany",Non-Binary,12.38,Overnight,18.65,Yes,79
+P8677,Comics,Books,1474.87,5,10,54,S170,55+,"London, UK",Male,4.16,Standard,9.01,No,10
+P1172,Jeans,Apparel,70.24,10,12,347,S686,25-34,"Cape Town, South Africa",Female,41.4,Overnight,5.45,No,88
+P5019,Refrigerator,Home Appliances,810.88,10,10,179,S967,35-44,"London, UK",Male,8.82,Express,1.5,Yes,18
+P6050,Skirt,Apparel,1741.33,25,8,400,S187,25-34,"Paris, France",Non-Binary,7.28,Express,2.33,Yes,66
+P6858,Washing Machine,Home Appliances,538.89,5,8,394,S561,55+,"Los Angeles, USA",Female,43.17,Overnight,2.5,Yes,77
+P4619,Slippers,Footwear,1632.28,25,12,413,S626,45-54,"Houston, USA",Female,36.32,Standard,5.67,Yes,93
+P3045,Shirt,Apparel,115.99,20,5,171,S808,45-54,"Phoenix, USA",Non-Binary,7.94,Standard,4.69,No,52
+P1999,Sneakers,Footwear,620.43,15,8,289,S241,35-44,"Berlin, Germany",Female,19.64,Standard,18.71,No,93
+P3677,Running Shoes,Footwear,91.11,25,12,207,S826,45-54,"Berlin, Germany",Female,39.67,Overnight,10.87,Yes,67
+P9036,Sweater,Apparel,645.31,25,10,378,S209,35-44,"Paris, France",Non-Binary,37.48,Express,13.42,Yes,34
+P6031,Slippers,Footwear,27.52,15,12,386,S965,25-34,"Toronto, Canada",Non-Binary,33.41,Express,1.07,No,68
+P2231,Magazines,Books,1047.33,25,5,147,S808,55+,"Cape Town, South Africa",Non-Binary,26.04,Overnight,15.85,Yes,37
+P4924,Slippers,Footwear,1048.88,15,5,68,S951,45-54,"Los Angeles, USA",Male,45.56,Standard,11.47,No,98
+P8244,Slippers,Footwear,150.92,10,12,44,S841,35-44,"Mumbai, India",Male,36.36,Standard,10.3,No,9
+P2853,Hiking Shoes,Footwear,1793.56,25,10,416,S760,45-54,"Toronto, Canada",Male,33.88,Express,17.8,No,66
+P9698,Laptop,Electronics,655.1,0,15,29,S929,55+,"Paris, France",Male,38.61,Overnight,17.8,No,9
+P4329,Air Conditioner,Home Appliances,1576.98,20,8,499,S498,25-34,"Phoenix, USA",Non-Binary,10.49,Overnight,14.94,Yes,34
+P4737,Socks,Apparel,889.95,25,8,255,S534,55+,"Berlin, Germany",Female,49.88,Express,10.99,No,47
+P2290,Non-Fiction,Books,100.75,20,12,188,S402,55+,"Los Angeles, USA",Non-Binary,27.65,Express,10.95,No,42
+P9618,Non-Fiction,Books,111.41,0,10,169,S636,45-54,"London, UK",Male,7.49,Standard,16.12,Yes,19
+P3667,Magazines,Books,1433.98,10,12,373,S967,45-54,"Toronto, Canada",Female,33.8,Express,12.93,Yes,74
+P1804,Running Shoes,Footwear,373.72,25,15,93,S875,55+,"Houston, USA",Non-Binary,1.22,Overnight,8.81,Yes,71
+P9124,Slippers,Footwear,1974.83,10,8,206,S359,55+,Singapore,Female,31.04,Standard,17.44,No,42
+P5013,Dress,Apparel,1977.85,20,8,220,S497,35-44,"London, UK",Non-Binary,14.22,Standard,6.88,No,70
+P2600,Boots,Footwear,1016.1,5,10,404,S764,25-34,"Chicago, USA",Female,20.06,Overnight,8.2,No,94
+P9918,Magazines,Books,1736.9,0,8,485,S647,25-34,"Chicago, USA",Female,5.44,Express,2.83,Yes,6
+P1621,Headphones,Electronics,686.64,5,5,36,S255,25-34,"Houston, USA",Male,3.6,Express,8.15,No,50
+P8269,Tablet,Electronics,762.48,10,5,383,S461,55+,"London, UK",Male,26.23,Overnight,9.57,Yes,91
+P4706,Air Conditioner,Home Appliances,1993.72,25,10,161,S361,45-54,"Paris, France",Non-Binary,31.39,Standard,12.73,Yes,66
+P9215,Jacket,Apparel,828.42,25,10,430,S192,55+,"Cape Town, South Africa",Male,0.31,Overnight,15.82,No,76
+P9979,Blender,Home Appliances,446.45,0,5,444,S919,25-34,"Toronto, Canada",Male,7.2,Overnight,4.47,No,27
+P1672,Refrigerator,Home Appliances,1953.11,25,15,14,S442,45-54,"Los Angeles, USA",Non-Binary,14.93,Overnight,19.72,Yes,26
+P6042,Washing Machine,Home Appliances,277.44,10,8,341,S346,25-34,"Sydney, Australia",Female,18.4,Express,2.07,No,2
+P6885,Blender,Home Appliances,470.72,10,8,485,S981,18-24,"Paris, France",Non-Binary,5.7,Overnight,1.8,Yes,64
+P1372,Jeans,Apparel,1981.68,15,8,172,S334,25-34,"Dubai, UAE",Female,1.47,Express,7.34,No,97
+P2699,Vacuum Cleaner,Home Appliances,262.49,25,15,186,S753,18-24,"Dubai, UAE",Male,14.19,Overnight,11.47,Yes,82
+P4350,Gaming Console,Electronics,1642.47,5,10,247,S799,18-24,"Dubai, UAE",Non-Binary,17.72,Standard,13.03,No,61
+P2550,Washing Machine,Home Appliances,152.42,15,8,438,S822,25-34,"Sydney, Australia",Non-Binary,0.35,Overnight,8.33,No,9
+P3669,Sandals,Footwear,1009.69,0,12,77,S315,25-34,"London, UK",Non-Binary,18.52,Overnight,2.69,No,73
+P7529,Monitor,Electronics,183.9,25,8,216,S926,55+,"Mumbai, India",Female,11.22,Overnight,2.75,No,28
+P3749,Graphic Novels,Books,283.93,0,8,152,S632,18-24,"Chicago, USA",Non-Binary,47.5,Standard,9.2,No,67
+P2511,Headphones,Electronics,1324.41,20,8,319,S255,45-54,"Cape Town, South Africa",Female,38.91,Overnight,11.62,Yes,9
+P5195,Fiction,Books,237.65,20,5,492,S386,18-24,"London, UK",Non-Binary,18.18,Overnight,18.27,Yes,21
+P9824,Sweater,Apparel,1027.66,25,10,184,S471,55+,"Los Angeles, USA",Non-Binary,47.85,Standard,7.59,No,27
+P3074,Non-Fiction,Books,1036.22,0,10,459,S882,25-34,"Chicago, USA",Non-Binary,16.06,Standard,1.09,No,10
+P2439,Monitor,Electronics,867.67,0,10,320,S337,45-54,"Toronto, Canada",Female,30.52,Standard,6.84,Yes,41
+P3413,Comics,Books,704.57,25,12,226,S507,55+,"Berlin, Germany",Non-Binary,11.56,Overnight,15.8,No,32
+P3346,Dishwasher,Home Appliances,181.71,15,15,394,S589,18-24,"Toronto, Canada",Female,46.02,Overnight,4.16,No,61
+P1890,Fiction,Books,1485.16,15,12,244,S945,35-44,"London, UK",Female,48.73,Standard,18.43,No,19
+P5652,Boots,Footwear,1789.12,15,10,10,S973,25-34,"Cape Town, South Africa",Female,46.15,Express,10.52,No,51
+P9472,Blender,Home Appliances,905.56,15,8,161,S210,45-54,"Paris, France",Male,5.4,Standard,6.13,No,17
+P4118,Sneakers,Footwear,1193.07,25,5,218,S740,35-44,"Chicago, USA",Male,21.0,Overnight,8.0,Yes,18
+P3355,Tablet,Electronics,77.0,10,5,101,S417,18-24,"Los Angeles, USA",Non-Binary,7.0,Overnight,13.09,Yes,69
+P4919,Graphic Novels,Books,474.35,15,10,245,S736,55+,"Houston, USA",Male,29.54,Overnight,4.53,Yes,55
+P3054,T-shirt,Apparel,1946.86,20,15,48,S675,25-34,"New York, USA",Non-Binary,34.44,Express,6.59,No,98
+P1857,Vacuum Cleaner,Home Appliances,1914.67,10,12,477,S374,25-34,"Sydney, Australia",Male,42.43,Overnight,7.87,No,32
+P3908,Microwave,Home Appliances,1724.83,5,8,219,S935,55+,"Mumbai, India",Female,37.66,Overnight,2.7,Yes,90
+P5110,Jeans,Apparel,1558.64,10,8,260,S575,35-44,"London, UK",Male,23.66,Standard,9.03,No,33
+P6096,Non-Fiction,Books,1210.39,0,15,332,S442,35-44,"Phoenix, USA",Female,40.15,Standard,1.62,No,29
+P6258,Textbooks,Books,681.18,5,12,454,S180,45-54,"Phoenix, USA",Female,28.59,Standard,3.51,Yes,57
+P9235,Jeans,Apparel,1334.33,10,12,360,S123,35-44,"Toronto, Canada",Non-Binary,46.73,Standard,6.07,Yes,43
+P4589,Smartwatch,Electronics,1746.22,10,15,456,S815,55+,"Toronto, Canada",Female,20.41,Standard,6.22,Yes,40
+P7399,Socks,Apparel,1087.22,10,5,213,S823,18-24,"Phoenix, USA",Non-Binary,3.68,Overnight,3.06,No,100
+P7043,Smartphone,Electronics,1936.5,5,5,82,S461,25-34,"Los Angeles, USA",Female,21.01,Overnight,18.09,Yes,34
+P8609,Graphic Novels,Books,1301.76,25,8,104,S450,35-44,"Tokyo, Japan",Female,18.39,Express,14.76,No,49
+P3813,Smartwatch,Electronics,847.54,20,15,77,S382,25-34,"Chicago, USA",Non-Binary,1.12,Express,8.26,Yes,89
+P8042,Hiking Shoes,Footwear,1136.01,10,8,411,S267,18-24,"Mumbai, India",Non-Binary,31.39,Overnight,9.86,No,7
+P5261,Dress,Apparel,1730.05,25,12,151,S129,35-44,"Houston, USA",Female,49.35,Overnight,5.98,Yes,34
+P9701,Tablet,Electronics,331.94,20,8,261,S138,18-24,Singapore,Male,36.43,Overnight,12.58,Yes,64
+P1712,Magazines,Books,376.99,25,8,66,S168,18-24,"Berlin, Germany",Non-Binary,26.65,Standard,18.06,Yes,2
+P1495,Boots,Footwear,768.97,5,15,360,S653,45-54,Singapore,Male,2.1,Express,12.56,No,40
+P8681,Socks,Apparel,16.79,25,10,193,S840,55+,"Tokyo, Japan",Non-Binary,26.65,Overnight,7.32,No,36
+P2085,Flats,Footwear,223.59,25,10,63,S696,25-34,"Sydney, Australia",Female,12.98,Standard,13.13,Yes,68
+P2841,Washing Machine,Home Appliances,1993.62,10,10,11,S767,25-34,"London, UK",Male,15.45,Overnight,16.62,No,20
+P2482,T-shirt,Apparel,1444.53,5,12,11,S814,45-54,"Paris, France",Female,4.85,Overnight,8.46,Yes,99
+P4878,Slippers,Footwear,1245.12,20,15,61,S273,55+,"Berlin, Germany",Non-Binary,7.05,Standard,12.07,No,61
+P3985,Textbooks,Books,868.49,0,12,180,S199,45-54,Singapore,Male,3.56,Overnight,5.69,No,28
+P8524,Biographies,Books,729.94,5,15,457,S408,45-54,"Berlin, Germany",Male,28.81,Express,2.07,No,22
+P7069,Speaker,Electronics,830.55,20,15,214,S947,35-44,"Tokyo, Japan",Male,22.1,Standard,19.05,Yes,48
+P4210,Smartwatch,Electronics,475.46,10,12,83,S606,25-34,"Dubai, UAE",Male,7.12,Express,19.24,No,32
+P1652,Sneakers,Footwear,958.24,20,10,3,S439,35-44,"Chicago, USA",Non-Binary,43.96,Overnight,15.1,No,10
+P5109,Microwave,Home Appliances,117.68,15,5,414,S251,45-54,"New York, USA",Male,30.52,Standard,1.32,No,5
+P6089,T-shirt,Apparel,1913.54,20,12,364,S226,45-54,"Dubai, UAE",Female,21.52,Standard,6.84,No,71
+P5636,Graphic Novels,Books,1702.38,5,10,29,S397,45-54,"Chicago, USA",Female,5.08,Overnight,5.38,Yes,56
+P1031,Slippers,Footwear,1931.64,25,5,455,S577,18-24,"London, UK",Female,49.76,Express,5.76,Yes,84
+P6910,Washing Machine,Home Appliances,156.61,5,10,315,S358,18-24,"Paris, France",Non-Binary,24.3,Overnight,6.83,Yes,40
+P2780,Cookbooks,Books,875.2,10,5,148,S716,25-34,"Houston, USA",Female,46.08,Express,13.51,Yes,42
+P6135,Hiking Shoes,Footwear,663.81,15,8,207,S111,25-34,"Paris, France",Non-Binary,29.66,Overnight,11.57,No,2
+P5982,Shirt,Apparel,206.6,20,12,370,S130,35-44,"Toronto, Canada",Female,17.06,Overnight,12.04,No,27
+P5223,Cookbooks,Books,1077.49,15,12,353,S169,25-34,"Phoenix, USA",Male,11.56,Express,7.97,Yes,72
+P1591,Comics,Books,33.24,25,8,364,S692,45-54,"Toronto, Canada",Female,23.49,Standard,11.58,No,0
+P7427,Washing Machine,Home Appliances,1464.45,10,8,119,S632,25-34,"Paris, France",Female,30.34,Overnight,16.36,Yes,69
+P8499,Headphones,Electronics,1920.37,15,10,190,S300,35-44,"Sydney, Australia",Male,24.44,Standard,15.94,No,65
+P2826,Headphones,Electronics,515.44,25,15,78,S441,45-54,"Phoenix, USA",Non-Binary,1.69,Standard,6.46,Yes,39
+P4263,Blender,Home Appliances,1485.04,10,15,189,S830,35-44,"Berlin, Germany",Female,21.95,Overnight,12.21,No,58
+P2493,Toaster,Home Appliances,791.68,5,15,477,S576,25-34,"Sydney, Australia",Female,48.21,Express,10.8,Yes,70
+P7550,Jeans,Apparel,1868.22,0,8,401,S758,55+,"Sydney, Australia",Female,35.7,Overnight,16.63,Yes,93
+P2445,Textbooks,Books,1957.05,20,5,304,S403,55+,"Toronto, Canada",Non-Binary,8.27,Overnight,11.28,No,13
+P4618,Smartwatch,Electronics,764.69,5,10,214,S103,55+,"Sydney, Australia",Non-Binary,21.39,Express,13.44,No,93
+P6864,T-shirt,Apparel,718.48,20,10,224,S172,45-54,"Los Angeles, USA",Female,26.54,Express,14.44,No,46
+P2902,Dishwasher,Home Appliances,1882.54,25,12,391,S328,45-54,"Phoenix, USA",Non-Binary,37.47,Express,4.39,Yes,49
+P1454,Jeans,Apparel,1160.21,15,10,84,S770,35-44,"Dubai, UAE",Female,2.71,Overnight,2.38,No,67
+P5111,Shirt,Apparel,589.48,10,8,143,S161,35-44,"Chicago, USA",Male,19.78,Express,1.96,Yes,61
+P1923,Washing Machine,Home Appliances,1812.77,15,8,428,S250,55+,"New York, USA",Non-Binary,8.29,Standard,3.46,No,84
+P5481,Headphones,Electronics,612.23,15,15,495,S559,45-54,"Houston, USA",Female,42.48,Standard,3.05,Yes,22
+P7452,Slippers,Footwear,133.35,20,10,120,S761,35-44,"Los Angeles, USA",Female,42.01,Overnight,17.92,Yes,21
+P7699,Dress,Apparel,117.56,5,10,83,S541,18-24,"Paris, France",Male,43.19,Standard,15.86,No,8
+P9807,Camera,Electronics,1343.55,10,8,436,S252,45-54,Singapore,Female,12.61,Standard,12.14,Yes,18
+P5854,Smartphone,Electronics,33.77,5,8,181,S756,45-54,"Cape Town, South Africa",Non-Binary,25.02,Overnight,16.49,No,36
+P8747,Toaster,Home Appliances,803.11,15,10,389,S824,25-34,"Toronto, Canada",Female,32.85,Overnight,6.56,No,91
+P2226,Refrigerator,Home Appliances,1744.06,25,10,59,S438,45-54,"Chicago, USA",Non-Binary,22.74,Standard,16.95,No,12
+P6509,Monitor,Electronics,852.34,20,12,453,S699,55+,"Chicago, USA",Male,1.79,Standard,17.91,Yes,38
+P9752,Washing Machine,Home Appliances,611.72,5,5,82,S758,45-54,"Berlin, Germany",Female,28.81,Standard,14.08,Yes,47
+P7284,Monitor,Electronics,1957.99,20,15,264,S540,18-24,"Houston, USA",Non-Binary,28.0,Standard,4.17,No,21
+P2007,Boots,Footwear,281.07,0,15,276,S516,35-44,"Cape Town, South Africa",Male,24.8,Standard,9.99,No,83
+P3077,Textbooks,Books,1946.73,5,12,31,S633,18-24,"Phoenix, USA",Non-Binary,0.27,Overnight,18.81,Yes,94
+P2425,Fiction,Books,1203.98,25,15,82,S875,45-54,"Phoenix, USA",Male,8.76,Express,17.95,No,1
+P9185,Monitor,Electronics,871.54,0,12,347,S659,35-44,"Tokyo, Japan",Non-Binary,41.6,Overnight,14.97,No,36
+P3529,Refrigerator,Home Appliances,228.09,25,15,76,S792,35-44,"Houston, USA",Non-Binary,45.6,Express,14.33,Yes,37
+P2017,T-shirt,Apparel,324.07,20,8,219,S485,18-24,"London, UK",Female,33.63,Standard,7.87,Yes,23
+P7042,Skirt,Apparel,280.96,10,12,257,S774,25-34,"Mumbai, India",Female,25.19,Overnight,12.91,Yes,19
+P9340,Toaster,Home Appliances,225.52,15,12,221,S631,35-44,"Los Angeles, USA",Female,27.62,Overnight,6.24,Yes,91
+P8955,Magazines,Books,1005.46,5,10,34,S647,18-24,"Houston, USA",Female,10.6,Standard,4.92,Yes,16
+P2987,Blender,Home Appliances,583.37,10,5,494,S113,25-34,"Phoenix, USA",Male,3.37,Overnight,4.14,Yes,94
+P3622,Vacuum Cleaner,Home Appliances,159.73,5,5,343,S111,25-34,"Los Angeles, USA",Non-Binary,15.79,Express,10.68,No,35
+P2063,Dress,Apparel,1103.36,5,5,229,S712,18-24,"London, UK",Female,39.6,Express,7.13,Yes,27
+P1951,Shorts,Apparel,1572.77,20,8,186,S193,35-44,"Dubai, UAE",Male,4.15,Overnight,7.79,Yes,78
+P8314,Skirt,Apparel,77.88,15,8,145,S518,35-44,"Cape Town, South Africa",Female,35.41,Express,13.56,Yes,43
+P2517,Heels,Footwear,1244.74,5,8,96,S427,25-34,"Tokyo, Japan",Non-Binary,34.89,Standard,15.41,No,10
+P3999,Toaster,Home Appliances,1278.55,5,15,350,S830,55+,"Chicago, USA",Non-Binary,22.63,Standard,13.71,Yes,98
+P7030,Running Shoes,Footwear,559.27,20,5,135,S455,45-54,"Paris, France",Non-Binary,17.95,Standard,14.9,No,64
+P4275,Headphones,Electronics,1345.29,0,5,116,S134,18-24,"New York, USA",Male,35.5,Standard,14.19,No,7
+P7775,Skirt,Apparel,687.64,15,8,424,S603,25-34,Singapore,Non-Binary,0.35,Overnight,17.68,No,89
+P2189,Non-Fiction,Books,736.77,0,8,96,S894,35-44,"Houston, USA",Male,37.79,Express,19.48,Yes,53
+P8286,Dishwasher,Home Appliances,1529.42,15,15,53,S262,55+,Singapore,Non-Binary,2.15,Express,2.64,Yes,72
+P3373,Graphic Novels,Books,152.32,25,5,376,S815,18-24,"Phoenix, USA",Female,2.66,Express,15.08,No,48
+P7597,Sandals,Footwear,1833.72,0,15,357,S851,25-34,"New York, USA",Non-Binary,28.06,Overnight,19.55,No,12
+P8435,Shorts,Apparel,586.63,15,8,390,S632,55+,"Dubai, UAE",Non-Binary,24.4,Overnight,18.14,No,65
+P7545,Smartwatch,Electronics,641.44,20,5,253,S953,35-44,"Houston, USA",Non-Binary,39.99,Overnight,7.0,Yes,3
+P2070,Dishwasher,Home Appliances,919.74,5,8,315,S983,18-24,"Toronto, Canada",Non-Binary,11.2,Express,15.29,No,28
+P6937,Textbooks,Books,159.4,15,15,462,S270,25-34,"Los Angeles, USA",Male,17.3,Standard,4.32,No,12
+P8733,Dress,Apparel,1136.91,15,8,476,S229,55+,"Phoenix, USA",Female,32.39,Standard,2.98,No,28
+P7619,Vacuum Cleaner,Home Appliances,631.29,10,15,412,S152,45-54,"Paris, France",Non-Binary,37.65,Express,17.62,No,99
+P5189,Headphones,Electronics,428.41,0,12,236,S696,18-24,"Los Angeles, USA",Male,13.19,Express,13.59,No,62
+P6803,Dress,Apparel,572.54,25,12,276,S864,35-44,Singapore,Female,27.11,Express,13.94,No,63
+P4825,Formal Shoes,Footwear,939.44,10,5,67,S342,18-24,"Phoenix, USA",Non-Binary,14.61,Standard,11.68,Yes,91
+P7696,Laptop,Electronics,1090.64,15,12,104,S609,25-34,"Toronto, Canada",Non-Binary,19.71,Standard,9.43,Yes,91
+P9971,Tablet,Electronics,815.81,25,10,481,S690,18-24,"Cape Town, South Africa",Non-Binary,30.11,Standard,6.01,Yes,66
+P9565,T-shirt,Apparel,457.67,10,5,413,S658,35-44,Singapore,Female,23.49,Standard,14.41,Yes,42
+P4877,Graphic Novels,Books,1480.33,15,15,1,S336,45-54,"Toronto, Canada",Male,29.61,Overnight,7.8,Yes,76
+P5225,Comics,Books,1382.81,5,5,384,S754,25-34,"Sydney, Australia",Non-Binary,45.53,Express,1.27,Yes,51
+P5660,Jeans,Apparel,1215.45,20,8,435,S728,18-24,"Dubai, UAE",Non-Binary,38.64,Express,14.95,No,59
+P5449,Toaster,Home Appliances,1224.92,20,5,415,S641,25-34,"Tokyo, Japan",Female,32.78,Express,6.75,Yes,15
+P8660,Fiction,Books,386.8,15,5,367,S601,55+,"Toronto, Canada",Non-Binary,41.13,Express,10.48,No,83
+P4385,Camera,Electronics,857.19,0,8,244,S961,55+,"Tokyo, Japan",Female,0.73,Express,19.17,No,77
+P9199,Washing Machine,Home Appliances,1870.89,15,15,420,S524,25-34,"Cape Town, South Africa",Non-Binary,11.39,Standard,2.15,No,16
+P2835,Magazines,Books,614.3,25,15,354,S389,55+,"Berlin, Germany",Non-Binary,38.35,Standard,8.83,Yes,34
+P1976,Jeans,Apparel,1571.06,0,15,301,S659,18-24,"Berlin, Germany",Female,0.34,Express,11.28,No,100
+P3436,Flats,Footwear,1770.05,25,10,147,S311,35-44,"Houston, USA",Non-Binary,9.18,Overnight,1.39,Yes,23
+P5920,Tablet,Electronics,662.85,25,5,465,S355,35-44,"Dubai, UAE",Female,24.87,Standard,15.92,Yes,23
+P8142,Vacuum Cleaner,Home Appliances,656.63,15,15,157,S506,18-24,"Houston, USA",Male,17.46,Overnight,6.35,No,35
+P5172,Hiking Shoes,Footwear,180.35,15,10,275,S546,18-24,"Phoenix, USA",Female,35.08,Standard,4.58,No,89
+P6548,Slippers,Footwear,1227.06,0,15,224,S697,55+,"Phoenix, USA",Female,23.0,Overnight,2.51,No,64
+P5238,Dress,Apparel,1786.97,15,12,451,S570,25-34,"Berlin, Germany",Non-Binary,24.19,Express,12.66,Yes,54
+P4095,Textbooks,Books,272.72,20,15,374,S731,45-54,"Berlin, Germany",Male,47.96,Standard,4.02,Yes,80
+P2815,Toaster,Home Appliances,900.06,15,5,154,S402,35-44,"New York, USA",Female,14.75,Express,14.06,Yes,74
+P8097,Formal Shoes,Footwear,362.97,25,10,85,S249,18-24,Singapore,Non-Binary,6.97,Express,13.5,Yes,86
+P9945,Flats,Footwear,1406.09,0,8,360,S727,45-54,"London, UK",Male,37.69,Express,14.21,Yes,99
+P6522,Boots,Footwear,480.1,25,12,382,S972,25-34,"London, UK",Female,3.56,Overnight,17.61,Yes,65
+P4128,Laptop,Electronics,356.65,0,10,151,S577,55+,"London, UK",Male,31.6,Standard,2.1,Yes,20
+P8018,Textbooks,Books,1995.74,5,12,411,S607,55+,"Los Angeles, USA",Non-Binary,18.84,Express,12.45,No,31
+P1730,Fiction,Books,665.01,25,10,440,S693,18-24,"Berlin, Germany",Non-Binary,14.96,Standard,15.39,Yes,10
+P2604,Gaming Console,Electronics,311.36,10,8,387,S928,18-24,"Toronto, Canada",Female,14.01,Standard,3.95,No,25
+P7296,Hiking Shoes,Footwear,252.01,0,15,123,S165,25-34,"Tokyo, Japan",Female,0.65,Overnight,17.35,No,55
+P8149,Hiking Shoes,Footwear,22.37,20,8,219,S833,18-24,Singapore,Male,7.48,Overnight,14.7,Yes,17
+P6109,Camera,Electronics,789.41,20,12,269,S810,18-24,"Chicago, USA",Female,29.58,Express,5.19,Yes,54
+P6566,Jeans,Apparel,1056.33,15,5,495,S420,55+,Singapore,Female,8.44,Standard,16.69,Yes,22
+P9959,Tablet,Electronics,226.8,25,12,470,S465,25-34,"Los Angeles, USA",Female,13.69,Express,14.75,No,39
+P5380,Skirt,Apparel,554.91,5,10,193,S457,18-24,"Mumbai, India",Female,2.34,Express,2.65,No,17
+P1320,Sweater,Apparel,866.77,0,10,244,S886,45-54,"Tokyo, Japan",Non-Binary,39.92,Express,12.85,Yes,70
+P9474,Biographies,Books,1974.19,15,15,174,S157,45-54,"Tokyo, Japan",Non-Binary,36.57,Standard,8.27,Yes,84
+P7201,Sweater,Apparel,138.88,15,10,398,S272,45-54,"Mumbai, India",Non-Binary,14.52,Standard,9.88,Yes,14
+P3758,Jacket,Apparel,95.14,10,8,352,S403,55+,"Chicago, USA",Non-Binary,4.21,Standard,19.08,Yes,28
+P4830,Gaming Console,Electronics,1035.19,20,10,234,S569,35-44,"Los Angeles, USA",Non-Binary,9.84,Express,19.93,Yes,7
+P1189,Speaker,Electronics,1132.47,20,5,51,S451,25-34,"Berlin, Germany",Male,0.28,Express,7.53,Yes,9
+P4354,Microwave,Home Appliances,757.08,0,5,255,S962,55+,"Cape Town, South Africa",Female,16.48,Standard,17.63,No,89
+P6626,Fiction,Books,847.92,0,15,414,S883,55+,"Los Angeles, USA",Male,47.92,Standard,18.09,Yes,15
+P2600,Comics,Books,802.58,15,10,100,S305,45-54,"Berlin, Germany",Male,25.71,Express,4.02,Yes,8
+P3987,Jacket,Apparel,1066.46,5,15,259,S272,35-44,"Chicago, USA",Male,3.18,Standard,6.56,Yes,100
+P4638,Dress,Apparel,721.61,0,5,467,S501,55+,"Chicago, USA",Non-Binary,49.43,Overnight,5.9,No,89
+P7440,Smartwatch,Electronics,1572.1,0,8,352,S372,35-44,"Cape Town, South Africa",Female,8.27,Express,10.55,Yes,10
+P6205,Monitor,Electronics,1889.26,15,15,220,S485,55+,"Los Angeles, USA",Male,35.72,Overnight,10.14,Yes,31
+P4615,Laptop,Electronics,1221.96,15,12,73,S209,45-54,"Paris, France",Non-Binary,33.2,Overnight,11.71,No,0
+P4299,Speaker,Electronics,360.18,0,10,124,S527,55+,"Paris, France",Male,7.24,Express,10.77,No,55
+P3786,Vacuum Cleaner,Home Appliances,1824.58,0,15,360,S541,45-54,"Los Angeles, USA",Female,2.37,Standard,17.55,Yes,91
+P6844,Sneakers,Footwear,1433.94,15,5,417,S235,25-34,"Mumbai, India",Non-Binary,47.32,Express,2.12,Yes,33
+P8309,Sandals,Footwear,1349.36,20,15,336,S261,18-24,"Berlin, Germany",Male,49.06,Express,2.97,Yes,51
+P8152,Magazines,Books,1569.72,15,12,45,S995,55+,"Paris, France",Non-Binary,23.06,Standard,15.72,No,55
+P6454,Sweater,Apparel,1593.89,15,8,61,S997,25-34,"Houston, USA",Female,17.72,Standard,19.43,No,52
+P2040,T-shirt,Apparel,34.66,0,10,487,S147,25-34,"Toronto, Canada",Non-Binary,23.32,Express,15.2,No,54
+P8526,Flats,Footwear,1447.66,15,5,71,S640,25-34,"Toronto, Canada",Female,47.12,Standard,14.43,No,2
+P9472,Hiking Shoes,Footwear,1556.28,10,5,215,S587,45-54,"Phoenix, USA",Non-Binary,2.44,Overnight,6.39,No,82
+P5416,Toaster,Home Appliances,1390.91,10,12,282,S237,45-54,"Phoenix, USA",Male,14.3,Overnight,18.75,Yes,34
+P3866,Shirt,Apparel,1490.79,20,12,36,S684,55+,"Sydney, Australia",Male,5.19,Overnight,4.11,No,47
+P7573,Headphones,Electronics,1070.69,10,10,239,S480,45-54,"Phoenix, USA",Female,32.41,Standard,12.93,Yes,74
+P8074,Laptop,Electronics,1854.68,10,15,156,S588,18-24,"Houston, USA",Male,29.35,Standard,10.04,No,51
+P7211,Formal Shoes,Footwear,1958.27,0,5,311,S725,18-24,"London, UK",Male,24.54,Express,5.57,Yes,14
+P7831,Headphones,Electronics,520.14,15,5,246,S342,45-54,"New York, USA",Female,27.23,Express,13.88,No,75
+P3550,Slippers,Footwear,1244.42,0,15,341,S718,45-54,"Los Angeles, USA",Male,6.25,Standard,18.05,Yes,96
+P7205,Non-Fiction,Books,1989.87,15,8,189,S173,25-34,"Toronto, Canada",Male,5.25,Overnight,15.86,No,76
+P6920,Fiction,Books,1310.69,10,15,254,S245,18-24,"Dubai, UAE",Male,7.52,Overnight,14.16,Yes,84
+P2748,Microwave,Home Appliances,195.66,20,8,477,S577,45-54,"Chicago, USA",Female,10.12,Express,10.36,No,97
+P5854,Magazines,Books,323.42,5,15,265,S539,25-34,"Mumbai, India",Female,23.1,Standard,2.0,Yes,20
+P3350,Smartphone,Electronics,1840.63,20,15,1,S857,18-24,"Dubai, UAE",Female,17.84,Express,2.95,No,41
+P2103,Tablet,Electronics,1741.65,10,15,308,S929,45-54,"Mumbai, India",Non-Binary,10.09,Express,6.75,Yes,74
+P1572,Headphones,Electronics,580.6,20,15,443,S150,35-44,"New York, USA",Non-Binary,32.54,Express,5.94,Yes,92
+P4743,Socks,Apparel,1918.7,5,5,51,S940,35-44,"Houston, USA",Non-Binary,17.82,Overnight,16.6,No,33
+P3244,Textbooks,Books,309.06,0,8,487,S404,45-54,"New York, USA",Female,12.45,Overnight,19.99,No,8
+P7962,Jacket,Apparel,1951.34,25,12,280,S734,55+,"London, UK",Male,13.8,Standard,1.11,Yes,24
+P8804,T-shirt,Apparel,562.6,10,15,9,S487,25-34,"New York, USA",Non-Binary,29.97,Standard,7.51,No,10
+P2015,Dress,Apparel,1447.2,15,8,418,S572,55+,"Berlin, Germany",Male,24.25,Express,2.96,No,76
+P1060,Blender,Home Appliances,604.75,5,12,499,S828,45-54,"Houston, USA",Non-Binary,19.25,Express,7.49,Yes,72
+P1652,Slippers,Footwear,974.33,0,5,201,S601,35-44,"Chicago, USA",Male,17.75,Express,7.06,Yes,93
+P8505,Dress,Apparel,1517.78,20,15,254,S220,35-44,"Phoenix, USA",Female,34.99,Overnight,2.42,Yes,66
+P5999,Gaming Console,Electronics,1751.14,25,8,455,S125,25-34,"Sydney, Australia",Female,8.96,Express,4.21,No,30
+P3512,Vacuum Cleaner,Home Appliances,100.49,15,8,182,S776,25-34,"Phoenix, USA",Non-Binary,26.64,Overnight,13.82,No,3
+P7358,Comics,Books,1526.65,25,15,336,S951,35-44,"Toronto, Canada",Non-Binary,13.57,Express,4.53,No,4
+P1786,Magazines,Books,926.49,5,15,52,S699,45-54,"Dubai, UAE",Male,48.43,Express,15.66,No,75
+P7880,Heels,Footwear,231.31,5,5,70,S904,45-54,"Toronto, Canada",Female,38.74,Standard,8.13,Yes,94
+P5312,Dishwasher,Home Appliances,1297.26,10,5,440,S370,55+,"Houston, USA",Non-Binary,47.56,Express,5.28,No,3
+P6199,Tablet,Electronics,214.29,5,10,484,S945,25-34,"Cape Town, South Africa",Male,21.57,Standard,13.29,Yes,33
+P3859,Boots,Footwear,336.47,10,8,271,S887,35-44,"Sydney, Australia",Female,34.51,Express,2.3,No,56
+P8414,Air Conditioner,Home Appliances,767.5,25,12,317,S813,35-44,"Paris, France",Female,19.59,Overnight,14.94,Yes,29
+P7467,Biographies,Books,1914.53,15,15,270,S249,55+,Singapore,Non-Binary,11.12,Standard,11.21,No,4
+P7178,Sandals,Footwear,151.91,20,8,280,S789,45-54,Singapore,Female,7.81,Express,5.84,No,89
+P6490,Slippers,Footwear,598.64,5,5,335,S667,45-54,"Phoenix, USA",Non-Binary,23.29,Standard,13.55,Yes,4
+P4698,Sandals,Footwear,875.78,25,12,486,S728,18-24,"Tokyo, Japan",Female,45.16,Standard,19.63,No,76
+P1627,Cookbooks,Books,175.8,0,10,227,S195,25-34,"Phoenix, USA",Non-Binary,8.65,Express,15.12,No,63
+P2629,Dishwasher,Home Appliances,1013.91,15,8,204,S325,35-44,"Dubai, UAE",Non-Binary,20.22,Express,18.52,No,37
+P3048,Toaster,Home Appliances,344.25,5,10,389,S937,45-54,Singapore,Female,42.31,Standard,14.48,No,34
+P5466,Washing Machine,Home Appliances,601.91,20,15,37,S770,45-54,"New York, USA",Non-Binary,4.47,Standard,3.71,Yes,38
+P8177,Refrigerator,Home Appliances,737.91,25,10,385,S425,55+,"Sydney, Australia",Female,29.59,Express,9.45,Yes,81
+P8805,Laptop,Electronics,1517.86,25,12,404,S736,55+,"Sydney, Australia",Non-Binary,45.94,Standard,12.22,No,20
+P8836,Shirt,Apparel,876.55,25,15,486,S657,45-54,"Mumbai, India",Non-Binary,12.51,Standard,1.69,No,73
+P2573,Shorts,Apparel,488.93,15,12,428,S843,35-44,"Sydney, Australia",Non-Binary,49.98,Overnight,15.99,No,12
+P1718,Hiking Shoes,Footwear,196.7,20,5,234,S402,55+,"Berlin, Germany",Non-Binary,40.73,Express,11.05,No,5
+P1599,Graphic Novels,Books,41.24,25,8,424,S919,45-54,"Phoenix, USA",Female,15.79,Express,16.03,No,17
+P1215,Microwave,Home Appliances,850.38,5,8,269,S618,55+,"Mumbai, India",Male,30.02,Standard,13.85,Yes,44
+P6217,Microwave,Home Appliances,1400.55,25,5,82,S375,55+,"Mumbai, India",Female,11.66,Standard,1.09,Yes,75
+P6058,Biographies,Books,1893.76,25,8,350,S119,25-34,"Berlin, Germany",Non-Binary,28.5,Standard,16.87,No,9
+P7311,Slippers,Footwear,1318.67,20,8,437,S550,25-34,"Mumbai, India",Non-Binary,35.56,Standard,5.3,No,20
+P9994,Graphic Novels,Books,754.36,20,5,168,S233,18-24,"Toronto, Canada",Female,40.87,Overnight,5.0,Yes,23
+P1609,Non-Fiction,Books,1836.94,5,15,309,S840,35-44,"Houston, USA",Non-Binary,44.96,Standard,2.5,Yes,43
+P9569,Sneakers,Footwear,1735.63,5,10,243,S649,35-44,"Mumbai, India",Male,41.21,Overnight,19.95,Yes,40
+P7850,Sneakers,Footwear,1830.54,0,5,424,S792,35-44,"Phoenix, USA",Male,39.39,Overnight,3.76,Yes,0
+P2419,Sneakers,Footwear,1299.33,10,10,493,S639,55+,"Cape Town, South Africa",Female,43.9,Standard,15.17,No,72
+P9607,Formal Shoes,Footwear,1557.8,0,8,70,S514,35-44,"London, UK",Non-Binary,11.01,Overnight,6.93,Yes,88
+P4271,Sneakers,Footwear,708.59,25,12,74,S636,45-54,"Phoenix, USA",Female,36.19,Standard,7.34,No,32
+P4798,Camera,Electronics,1352.32,25,8,196,S696,45-54,"Chicago, USA",Female,20.03,Express,6.25,Yes,73
+P1396,Non-Fiction,Books,279.07,20,12,373,S823,35-44,"Berlin, Germany",Male,28.59,Express,8.88,No,42
+P1751,Graphic Novels,Books,1152.05,0,8,482,S455,35-44,"Tokyo, Japan",Non-Binary,30.14,Express,4.86,No,93
+P8961,Magazines,Books,1169.2,10,12,500,S720,25-34,"Chicago, USA",Non-Binary,43.12,Express,15.97,No,86
+P5602,Sandals,Footwear,1931.91,20,10,166,S908,25-34,"Tokyo, Japan",Male,46.05,Overnight,15.24,No,7
+P1434,Smartphone,Electronics,1836.76,0,12,138,S347,55+,"Paris, France",Non-Binary,42.32,Standard,19.48,Yes,60
+P3343,Non-Fiction,Books,819.44,5,10,81,S307,18-24,"Phoenix, USA",Female,38.77,Express,6.58,No,45
+P6963,Jeans,Apparel,1785.01,15,12,312,S524,25-34,"Toronto, Canada",Non-Binary,31.07,Express,6.97,No,53
+P5001,Heels,Footwear,1776.51,10,12,377,S536,45-54,"Chicago, USA",Male,45.2,Overnight,7.65,No,49
+P4231,Sneakers,Footwear,1379.83,25,5,86,S632,45-54,"Tokyo, Japan",Male,34.37,Overnight,12.15,Yes,80
+P2277,Sweater,Apparel,776.14,0,12,356,S733,35-44,"Sydney, Australia",Non-Binary,28.6,Express,6.04,Yes,29
+P7713,Boots,Footwear,1952.23,0,12,303,S543,25-34,"Houston, USA",Male,36.27,Standard,3.93,No,62
+P8137,Fiction,Books,1048.85,20,12,289,S624,55+,"Mumbai, India",Male,20.17,Standard,2.73,No,91
+P6344,Biographies,Books,609.0,20,15,4,S141,18-24,"New York, USA",Non-Binary,8.33,Standard,13.9,Yes,52
+P6267,Blender,Home Appliances,1769.0,25,5,33,S887,55+,"Tokyo, Japan",Male,4.08,Standard,8.39,Yes,4
+P2000,Air Conditioner,Home Appliances,289.11,15,10,458,S918,45-54,"Cape Town, South Africa",Female,1.57,Express,9.95,Yes,47
+P1066,Blender,Home Appliances,1677.8,25,10,418,S879,45-54,"Mumbai, India",Non-Binary,2.08,Overnight,4.67,No,57
+P6181,Monitor,Electronics,1604.15,20,5,35,S793,45-54,"Chicago, USA",Female,11.55,Express,14.61,No,92
+P8149,Smartphone,Electronics,1507.64,10,10,232,S819,18-24,"Toronto, Canada",Male,28.87,Overnight,14.91,No,88
+P5034,Dress,Apparel,1454.93,20,15,70,S476,25-34,"Mumbai, India",Non-Binary,28.57,Express,9.75,No,24
+P5607,Toaster,Home Appliances,17.71,20,15,125,S156,25-34,"Los Angeles, USA",Non-Binary,45.37,Standard,13.77,No,51
+P1630,Skirt,Apparel,1871.44,10,10,172,S757,35-44,"Chicago, USA",Male,37.34,Overnight,5.66,No,64
+P2291,Microwave,Home Appliances,808.0,15,15,477,S827,55+,"Sydney, Australia",Male,36.86,Overnight,13.87,Yes,8
+P1072,Hiking Shoes,Footwear,1589.28,10,10,136,S451,45-54,"Sydney, Australia",Male,1.36,Standard,5.85,Yes,99
+P1856,Air Conditioner,Home Appliances,937.34,0,5,322,S890,25-34,"Chicago, USA",Non-Binary,19.63,Overnight,19.36,Yes,34
+P6981,Monitor,Electronics,1570.34,25,12,136,S899,35-44,"Paris, France",Female,14.16,Overnight,5.63,Yes,84
+P1689,Sweater,Apparel,1308.71,15,10,24,S906,35-44,"Sydney, Australia",Non-Binary,23.58,Express,11.88,Yes,79
+P3754,Shirt,Apparel,1934.09,25,5,403,S799,18-24,Singapore,Male,47.79,Standard,15.74,Yes,63
+P2348,Flats,Footwear,402.44,15,5,91,S671,35-44,"Toronto, Canada",Female,49.83,Express,15.55,No,60
+P4352,Refrigerator,Home Appliances,654.47,25,10,276,S226,45-54,"Sydney, Australia",Male,17.31,Express,7.88,Yes,21
+P1157,Microwave,Home Appliances,1447.73,10,15,457,S649,55+,"Sydney, Australia",Non-Binary,42.92,Overnight,2.14,Yes,5
+P7125,Graphic Novels,Books,29.23,25,10,55,S644,18-24,"New York, USA",Male,42.98,Standard,2.61,No,2
+P1658,Running Shoes,Footwear,749.92,20,12,462,S798,55+,"Toronto, Canada",Female,29.79,Overnight,12.02,Yes,60
+P7386,Microwave,Home Appliances,1483.83,5,10,374,S286,35-44,"Toronto, Canada",Non-Binary,4.82,Express,10.36,No,26
+P6382,Shirt,Apparel,379.3,25,15,380,S521,45-54,"Berlin, Germany",Female,11.18,Overnight,16.48,No,62
+P2546,Fiction,Books,1297.65,0,12,244,S819,55+,"Los Angeles, USA",Male,9.1,Express,3.72,No,11
+P7052,Fiction,Books,208.37,15,10,20,S529,18-24,Singapore,Non-Binary,39.26,Overnight,5.23,Yes,48
+P9859,Hiking Shoes,Footwear,1923.08,25,10,162,S777,45-54,"Dubai, UAE",Female,46.75,Overnight,1.86,No,92
+P7200,Socks,Apparel,1241.88,0,15,169,S485,35-44,"Cape Town, South Africa",Female,27.51,Express,6.33,Yes,85
+P4349,Refrigerator,Home Appliances,1186.14,25,5,377,S585,18-24,"Chicago, USA",Male,43.83,Standard,11.3,Yes,62
+P5607,Graphic Novels,Books,1599.63,0,5,100,S305,25-34,"Paris, France",Non-Binary,34.2,Express,16.86,Yes,93
+P6947,Smartwatch,Electronics,1624.0,25,15,481,S704,35-44,"Dubai, UAE",Male,12.75,Overnight,8.83,No,69
+P2788,Fiction,Books,459.63,0,12,351,S696,55+,"Los Angeles, USA",Male,22.4,Overnight,8.31,No,61
+P2206,Sneakers,Footwear,1997.07,20,10,303,S546,55+,"London, UK",Non-Binary,25.01,Express,7.05,Yes,49
+P6643,Smartphone,Electronics,331.14,20,5,69,S836,55+,Singapore,Female,48.27,Overnight,7.37,No,77
+P9029,Sneakers,Footwear,1267.72,25,15,427,S691,18-24,"London, UK",Male,40.71,Express,10.15,Yes,51
+P5665,Boots,Footwear,851.87,20,10,124,S299,18-24,"Tokyo, Japan",Female,36.94,Standard,2.72,Yes,93
+P4568,Jeans,Apparel,1223.61,0,15,8,S290,45-54,"Toronto, Canada",Non-Binary,0.19,Express,13.41,Yes,47
+P6031,Monitor,Electronics,791.32,15,15,416,S747,25-34,"Paris, France",Non-Binary,33.91,Overnight,19.03,Yes,36
+P5255,Gaming Console,Electronics,74.53,0,8,102,S785,45-54,"Paris, France",Female,20.3,Standard,18.2,Yes,6
+P2655,Graphic Novels,Books,933.67,25,8,185,S175,55+,"Phoenix, USA",Male,41.2,Standard,7.68,No,63
+P1810,Monitor,Electronics,206.09,20,5,47,S623,35-44,"Los Angeles, USA",Non-Binary,43.44,Express,13.36,Yes,64
+P5337,Textbooks,Books,1657.52,20,8,375,S327,35-44,"Mumbai, India",Male,25.2,Express,9.83,No,93
+P9761,Comics,Books,655.44,0,5,277,S828,35-44,"Los Angeles, USA",Female,32.64,Overnight,9.95,Yes,64
+P6531,Refrigerator,Home Appliances,1792.62,15,15,357,S242,25-34,"Cape Town, South Africa",Female,31.5,Overnight,3.6,No,39
+P8835,Camera,Electronics,1268.9,0,12,258,S431,18-24,"Berlin, Germany",Male,46.45,Express,2.18,Yes,12
+P4080,Dress,Apparel,154.43,10,5,3,S788,45-54,"Phoenix, USA",Male,44.46,Overnight,15.4,No,40
+P6118,Running Shoes,Footwear,558.71,25,12,196,S959,18-24,"Toronto, Canada",Non-Binary,27.22,Express,4.38,No,27
+P1294,Smartphone,Electronics,419.46,15,5,152,S312,25-34,"Los Angeles, USA",Female,17.79,Standard,6.54,No,54
+P7609,Washing Machine,Home Appliances,694.92,0,15,84,S752,35-44,"Paris, France",Non-Binary,49.45,Standard,11.16,Yes,96
+P4817,Sandals,Footwear,54.85,15,10,263,S750,25-34,"Berlin, Germany",Female,13.19,Standard,10.62,No,39
+P6775,Graphic Novels,Books,301.21,25,15,291,S572,35-44,"Mumbai, India",Male,10.67,Overnight,17.08,No,9
+P9491,Flats,Footwear,37.51,5,8,64,S754,25-34,"Los Angeles, USA",Non-Binary,20.04,Standard,18.99,Yes,47
+P9392,Non-Fiction,Books,398.59,25,15,381,S752,25-34,"Tokyo, Japan",Male,17.84,Overnight,7.24,Yes,33
+P4976,Smartwatch,Electronics,1457.25,0,10,463,S437,35-44,"Dubai, UAE",Male,47.02,Overnight,9.6,Yes,62
+P4953,Slippers,Footwear,1469.79,10,15,384,S467,25-34,"Toronto, Canada",Female,6.76,Standard,13.48,Yes,37
+P4386,Camera,Electronics,1633.86,25,5,425,S751,18-24,"Tokyo, Japan",Female,2.47,Express,19.22,Yes,93
+P1401,Running Shoes,Footwear,684.2,20,12,386,S199,35-44,"Toronto, Canada",Non-Binary,41.75,Overnight,7.5,Yes,44
+P6204,Dress,Apparel,1897.93,10,8,209,S406,55+,"London, UK",Male,44.17,Express,6.74,No,65
+P4311,Dress,Apparel,1615.88,25,10,62,S471,35-44,"Mumbai, India",Female,10.24,Express,10.24,Yes,22
+P8925,Gaming Console,Electronics,1010.43,15,12,327,S833,25-34,"Berlin, Germany",Female,22.74,Overnight,18.68,Yes,85
+P2577,Washing Machine,Home Appliances,994.7,25,5,208,S697,18-24,"Chicago, USA",Female,44.6,Standard,19.21,Yes,83
+P1485,Skirt,Apparel,559.87,0,12,15,S203,18-24,"Phoenix, USA",Male,25.99,Overnight,18.0,Yes,58
+P1973,Smartphone,Electronics,735.34,5,10,248,S485,35-44,"Toronto, Canada",Male,30.49,Express,5.33,Yes,20
+P5227,Washing Machine,Home Appliances,1528.55,15,10,200,S239,25-34,"Paris, France",Non-Binary,22.55,Overnight,12.3,No,76
+P1616,Sweater,Apparel,1670.6,15,5,158,S171,18-24,"Paris, France",Male,12.79,Express,14.9,Yes,55
+P9177,Formal Shoes,Footwear,518.03,20,8,405,S366,55+,"Houston, USA",Female,39.24,Overnight,15.49,Yes,72
+P2577,Gaming Console,Electronics,969.24,20,12,153,S303,25-34,"Houston, USA",Female,42.0,Standard,8.54,Yes,82
+P6573,Monitor,Electronics,1954.51,15,15,262,S572,18-24,"New York, USA",Female,10.46,Overnight,11.84,Yes,100
+P5586,Gaming Console,Electronics,1927.82,10,5,129,S853,18-24,"London, UK",Non-Binary,26.4,Overnight,3.98,No,87
+P3061,Formal Shoes,Footwear,1148.27,10,5,381,S247,45-54,"Phoenix, USA",Non-Binary,17.68,Overnight,17.08,Yes,5
+P3464,Running Shoes,Footwear,741.35,15,12,127,S347,45-54,"Toronto, Canada",Male,17.05,Overnight,1.33,No,10
+P9196,Washing Machine,Home Appliances,1680.65,5,5,452,S251,25-34,"Dubai, UAE",Non-Binary,21.42,Overnight,15.55,Yes,87
+P6179,Graphic Novels,Books,1537.74,25,10,2,S153,18-24,"Mumbai, India",Female,38.75,Standard,3.81,No,44
+P5117,Camera,Electronics,494.9,0,8,404,S499,25-34,"Los Angeles, USA",Male,1.57,Express,2.99,Yes,89
+P9800,Smartwatch,Electronics,1359.25,10,12,9,S552,55+,"Cape Town, South Africa",Non-Binary,11.6,Standard,11.71,No,59
+P9797,Slippers,Footwear,259.69,0,5,392,S879,35-44,"Mumbai, India",Non-Binary,19.15,Express,13.42,Yes,92
+P3638,Smartwatch,Electronics,1160.66,0,12,381,S683,25-34,"Cape Town, South Africa",Non-Binary,27.86,Express,15.13,Yes,46
+P5627,Headphones,Electronics,1951.36,10,10,342,S308,55+,"Houston, USA",Non-Binary,31.84,Overnight,15.74,Yes,54
+P6066,Blender,Home Appliances,1084.1,0,15,209,S558,55+,"Dubai, UAE",Male,40.4,Standard,8.78,No,35
+P1657,Socks,Apparel,1966.04,10,5,450,S206,45-54,"Mumbai, India",Non-Binary,19.1,Overnight,3.95,Yes,82
+P2488,Headphones,Electronics,812.73,5,8,25,S464,35-44,"Phoenix, USA",Male,7.74,Standard,3.03,Yes,41
+P1647,Microwave,Home Appliances,41.28,10,5,349,S489,35-44,"Cape Town, South Africa",Non-Binary,48.3,Overnight,2.72,Yes,9
+P5347,Toaster,Home Appliances,1435.96,25,10,195,S782,18-24,"Mumbai, India",Female,10.74,Express,12.23,No,0
+P1346,Shirt,Apparel,1886.14,15,5,18,S820,45-54,"Mumbai, India",Male,33.63,Express,5.9,No,69
+P3433,Toaster,Home Appliances,1472.52,15,15,450,S681,55+,Singapore,Male,7.09,Express,3.03,No,44
+P7342,Smartphone,Electronics,275.0,15,10,114,S583,25-34,"London, UK",Male,32.59,Express,13.1,Yes,11
+P6028,Boots,Footwear,1756.85,15,15,76,S138,25-34,"Phoenix, USA",Female,20.45,Standard,12.85,No,63
+P3646,Skirt,Apparel,1050.9,5,12,300,S972,18-24,"Houston, USA",Female,23.81,Overnight,2.31,Yes,74
+P4416,Air Conditioner,Home Appliances,328.82,5,8,208,S969,25-34,"Chicago, USA",Female,3.91,Express,1.41,No,45
+P9650,Headphones,Electronics,502.36,20,8,87,S318,55+,"Dubai, UAE",Female,47.62,Overnight,15.02,Yes,16
+P7360,Washing Machine,Home Appliances,1000.52,15,10,348,S521,35-44,"Paris, France",Male,30.31,Standard,15.64,Yes,82
+P1767,Tablet,Electronics,755.51,25,8,364,S361,35-44,"New York, USA",Female,35.67,Standard,6.32,Yes,17
+P5910,Refrigerator,Home Appliances,1535.2,25,12,327,S212,55+,"London, UK",Male,48.07,Overnight,3.75,Yes,41
+P2018,Sandals,Footwear,1898.19,25,10,185,S955,25-34,"Tokyo, Japan",Female,47.28,Overnight,13.9,Yes,59
+P5609,Magazines,Books,1749.05,20,10,156,S471,45-54,"Paris, France",Male,20.56,Overnight,8.46,Yes,44
+P6575,Toaster,Home Appliances,1504.28,25,5,98,S507,18-24,"Sydney, Australia",Non-Binary,35.2,Overnight,3.25,No,91
+P8613,Washing Machine,Home Appliances,53.07,25,12,191,S307,55+,"Houston, USA",Male,37.53,Express,1.64,Yes,53
+P6640,Heels,Footwear,52.82,25,5,112,S530,18-24,"London, UK",Non-Binary,13.46,Overnight,11.86,Yes,62
+P5649,Dishwasher,Home Appliances,218.14,15,5,206,S942,55+,"Phoenix, USA",Female,48.52,Overnight,19.93,No,0
+P3872,Boots,Footwear,1573.69,20,12,65,S280,45-54,"New York, USA",Male,16.3,Express,13.29,No,28
+P8668,Non-Fiction,Books,1317.14,5,10,467,S344,18-24,"Berlin, Germany",Female,28.78,Overnight,3.6,Yes,26
+P5575,Socks,Apparel,1336.8,20,12,235,S354,35-44,"Mumbai, India",Male,0.94,Standard,18.25,Yes,94
+P9625,Fiction,Books,164.51,10,12,364,S977,25-34,"Mumbai, India",Non-Binary,35.21,Standard,7.61,Yes,85
+P7894,Sneakers,Footwear,1674.0,20,5,426,S329,45-54,Singapore,Male,0.9,Overnight,8.88,No,91
+P2946,Refrigerator,Home Appliances,261.37,20,15,8,S122,35-44,"Los Angeles, USA",Non-Binary,45.9,Standard,9.09,No,56
+P5724,Skirt,Apparel,1836.95,15,10,97,S132,35-44,"Chicago, USA",Male,1.94,Express,17.24,Yes,74
+P2648,Smartwatch,Electronics,982.0,0,15,459,S485,25-34,"New York, USA",Male,49.07,Standard,14.03,Yes,5
+P9358,Heels,Footwear,682.83,25,8,96,S851,55+,"Toronto, Canada",Female,30.94,Express,10.49,No,23
+P6774,Shorts,Apparel,313.75,0,5,281,S159,18-24,"Mumbai, India",Non-Binary,22.26,Express,17.74,No,81
+P9927,Shorts,Apparel,291.89,5,10,493,S260,18-24,"Sydney, Australia",Non-Binary,29.51,Standard,13.7,No,22
+P7697,Smartphone,Electronics,1185.89,0,5,424,S910,45-54,"Phoenix, USA",Female,36.28,Overnight,3.05,Yes,89
+P5179,Fiction,Books,1594.47,20,10,44,S443,25-34,"Sydney, Australia",Male,20.52,Express,1.65,Yes,19
+P8054,Monitor,Electronics,1558.26,15,8,419,S761,55+,"Tokyo, Japan",Non-Binary,44.27,Standard,19.3,Yes,63
+P6677,Jacket,Apparel,1041.37,25,10,80,S164,45-54,"Toronto, Canada",Non-Binary,29.3,Standard,15.17,Yes,11
+P6010,Air Conditioner,Home Appliances,101.01,25,10,219,S495,25-34,"Berlin, Germany",Non-Binary,48.25,Overnight,4.36,No,63
+P7817,Jacket,Apparel,755.88,10,5,277,S109,45-54,"Chicago, USA",Male,29.46,Overnight,3.7,Yes,2
+P7953,Textbooks,Books,1001.1,5,15,175,S402,18-24,"Cape Town, South Africa",Male,42.79,Overnight,16.51,No,99
+P8610,Monitor,Electronics,1490.25,20,10,438,S171,55+,"Houston, USA",Male,16.43,Overnight,13.71,Yes,15
+P8328,Shorts,Apparel,698.0,5,8,238,S493,45-54,"Tokyo, Japan",Male,45.36,Express,8.94,Yes,15
+P1168,Cookbooks,Books,1340.99,10,12,235,S223,18-24,"Berlin, Germany",Male,42.99,Express,4.25,Yes,55
+P7779,Biographies,Books,1687.27,5,5,443,S931,35-44,"Mumbai, India",Male,19.81,Express,19.37,Yes,65
+P4401,Running Shoes,Footwear,1391.25,20,5,192,S803,18-24,"Berlin, Germany",Male,13.79,Overnight,3.64,Yes,74
+P5929,Vacuum Cleaner,Home Appliances,958.96,5,10,413,S220,35-44,"Cape Town, South Africa",Female,3.84,Standard,11.66,Yes,84
+P1003,Smartwatch,Electronics,1824.96,25,5,371,S855,45-54,"Toronto, Canada",Female,38.33,Overnight,19.09,No,31
+P1270,Headphones,Electronics,912.76,20,12,21,S404,25-34,"Phoenix, USA",Non-Binary,12.48,Standard,5.74,No,40
+P9224,Smartphone,Electronics,1281.16,25,8,490,S141,55+,"Paris, France",Male,10.12,Overnight,3.06,No,7
+P9939,Sneakers,Footwear,511.78,0,12,233,S302,18-24,"Paris, France",Female,24.86,Overnight,19.72,Yes,32
+P1125,Hiking Shoes,Footwear,1509.38,10,15,305,S250,25-34,"Dubai, UAE",Non-Binary,47.79,Standard,2.3,No,39
+P2682,Air Conditioner,Home Appliances,1606.37,20,5,485,S291,25-34,"Toronto, Canada",Non-Binary,15.08,Overnight,1.52,Yes,95
+P9949,Boots,Footwear,275.32,25,8,236,S533,45-54,"London, UK",Male,15.29,Express,2.48,No,71
+P9692,Blender,Home Appliances,1246.99,20,15,328,S639,55+,"Dubai, UAE",Female,13.73,Standard,11.85,No,36
+P9263,Air Conditioner,Home Appliances,280.43,5,10,497,S148,55+,"New York, USA",Non-Binary,1.88,Overnight,13.81,No,78
+P2604,Blender,Home Appliances,1979.39,15,10,416,S141,18-24,"Los Angeles, USA",Non-Binary,7.59,Overnight,2.33,Yes,80
+P6901,Headphones,Electronics,27.44,25,8,190,S443,45-54,"Chicago, USA",Male,45.78,Express,11.76,Yes,96
+P5589,Comics,Books,1137.67,15,8,364,S763,45-54,"Dubai, UAE",Female,45.05,Overnight,15.27,Yes,77
+P6788,Heels,Footwear,1123.1,10,15,142,S987,45-54,"Berlin, Germany",Male,6.2,Overnight,17.06,No,94
+P4282,Sneakers,Footwear,814.47,20,12,32,S669,45-54,"New York, USA",Male,38.95,Standard,9.26,No,38
+P4979,Headphones,Electronics,1123.86,10,8,51,S293,55+,"Houston, USA",Non-Binary,21.26,Overnight,18.04,No,56
+P3213,Sneakers,Footwear,421.86,25,12,257,S376,18-24,"Mumbai, India",Male,13.93,Express,19.56,Yes,43
+P5363,Skirt,Apparel,1972.86,15,10,407,S962,18-24,"New York, USA",Female,39.65,Overnight,5.11,No,37
+P9568,Toaster,Home Appliances,620.65,0,8,219,S521,18-24,"Houston, USA",Male,17.01,Overnight,13.31,Yes,12
+P1886,Smartphone,Electronics,841.0,15,5,297,S531,25-34,"Berlin, Germany",Male,11.61,Overnight,13.98,No,45
+P6864,Textbooks,Books,1086.94,5,10,185,S726,55+,"New York, USA",Male,20.41,Standard,15.68,No,31
+P4800,Running Shoes,Footwear,722.46,25,12,378,S846,18-24,"Mumbai, India",Non-Binary,15.84,Standard,7.04,No,38
+P3183,Blender,Home Appliances,121.13,20,10,24,S429,18-24,"Houston, USA",Male,7.1,Standard,17.57,Yes,92
+P2827,Air Conditioner,Home Appliances,583.56,25,12,232,S209,45-54,"Cape Town, South Africa",Male,47.5,Standard,3.47,No,46
+P6278,Comics,Books,1590.14,0,5,6,S449,25-34,"London, UK",Female,29.05,Standard,16.32,No,23
+P7861,Comics,Books,586.92,5,8,436,S912,18-24,"Berlin, Germany",Female,41.22,Overnight,9.58,Yes,57
+P1632,Washing Machine,Home Appliances,1429.36,20,10,104,S152,45-54,"Cape Town, South Africa",Male,36.86,Express,18.85,Yes,42
+P5375,Fiction,Books,197.78,15,10,184,S801,18-24,"Sydney, Australia",Non-Binary,37.71,Overnight,12.76,Yes,83
+P1607,Biographies,Books,833.38,25,8,417,S429,35-44,"Mumbai, India",Non-Binary,48.75,Express,7.95,Yes,23
+P1861,Air Conditioner,Home Appliances,1061.26,20,15,296,S941,35-44,"Cape Town, South Africa",Non-Binary,33.37,Express,1.8,No,78
+P4966,Washing Machine,Home Appliances,1052.61,25,15,410,S433,18-24,"Cape Town, South Africa",Female,17.19,Standard,18.27,Yes,63
+P6777,Microwave,Home Appliances,1246.64,20,12,35,S626,45-54,"Cape Town, South Africa",Male,8.87,Standard,6.65,No,96
+P9349,Hiking Shoes,Footwear,730.56,10,5,20,S583,55+,"Mumbai, India",Male,36.57,Overnight,5.33,No,39
+P8660,Toaster,Home Appliances,239.55,25,12,499,S306,35-44,"Berlin, Germany",Male,24.66,Express,10.37,No,22
+P1458,Tablet,Electronics,1450.34,0,15,353,S146,35-44,"Berlin, Germany",Female,4.76,Standard,16.93,Yes,51
+P6052,Graphic Novels,Books,991.54,25,5,67,S874,18-24,"Dubai, UAE",Male,33.03,Standard,18.64,No,57
+P8994,T-shirt,Apparel,1623.41,0,5,484,S506,35-44,"London, UK",Male,4.03,Standard,15.15,No,19
+P9134,Speaker,Electronics,406.94,25,15,488,S968,25-34,"Sydney, Australia",Non-Binary,26.07,Overnight,10.48,No,62
+P1337,Blender,Home Appliances,1595.09,15,10,198,S254,45-54,"Cape Town, South Africa",Female,21.17,Express,14.6,Yes,37
+P6643,Microwave,Home Appliances,1312.96,25,10,216,S751,45-54,"Tokyo, Japan",Female,10.24,Standard,10.01,No,24
+P5612,Textbooks,Books,1418.62,15,12,233,S248,35-44,"Berlin, Germany",Female,37.06,Express,18.04,Yes,52
+P2344,Magazines,Books,1030.16,15,5,115,S866,55+,"Toronto, Canada",Male,33.53,Overnight,19.89,Yes,43
+P5054,Headphones,Electronics,1719.87,0,15,448,S911,45-54,"Berlin, Germany",Non-Binary,37.7,Express,8.46,Yes,74
+P5345,Air Conditioner,Home Appliances,1282.17,20,15,243,S717,45-54,"New York, USA",Male,10.25,Express,15.68,Yes,45
+P7514,Socks,Apparel,1589.65,0,8,390,S878,18-24,"Dubai, UAE",Male,6.76,Overnight,13.56,No,73
+P4601,Graphic Novels,Books,762.83,20,10,141,S344,35-44,"New York, USA",Male,23.43,Express,14.31,Yes,14
+P4797,Cookbooks,Books,1518.28,10,10,18,S343,25-34,"Mumbai, India",Non-Binary,20.15,Overnight,9.74,No,19
+P4254,Headphones,Electronics,309.56,15,5,172,S967,18-24,"Houston, USA",Female,9.58,Standard,12.15,Yes,59
+P3123,Tablet,Electronics,1062.47,15,10,256,S688,55+,"Sydney, Australia",Non-Binary,0.81,Express,17.54,No,35
+P8915,Dress,Apparel,878.93,20,8,94,S756,18-24,"Paris, France",Female,44.73,Overnight,5.5,No,55
+P1941,Hiking Shoes,Footwear,678.95,20,5,466,S284,55+,"Houston, USA",Female,32.46,Express,17.65,No,35
+P1100,T-shirt,Apparel,1082.78,10,8,308,S877,35-44,"Chicago, USA",Non-Binary,6.58,Standard,15.45,Yes,92
+P3181,Socks,Apparel,1270.81,5,5,108,S367,35-44,"Paris, France",Non-Binary,6.86,Express,2.52,Yes,71
+P1502,Sandals,Footwear,1702.66,25,10,294,S527,18-24,"Los Angeles, USA",Male,45.42,Standard,8.58,No,68
+P5169,Speaker,Electronics,391.48,25,15,200,S628,25-34,"Phoenix, USA",Female,28.67,Standard,5.35,Yes,48
+P9740,Washing Machine,Home Appliances,137.08,15,5,361,S142,18-24,"Paris, France",Male,49.74,Overnight,18.35,Yes,65
+P9283,Jeans,Apparel,66.86,10,15,348,S405,25-34,"Tokyo, Japan",Female,22.77,Overnight,9.45,No,22
+P6128,Slippers,Footwear,1653.86,25,10,476,S107,45-54,"Cape Town, South Africa",Non-Binary,9.33,Express,16.41,Yes,63
+P9037,Dishwasher,Home Appliances,736.25,15,15,69,S504,55+,"Berlin, Germany",Non-Binary,31.58,Express,12.09,No,40
+P3346,Skirt,Apparel,1422.52,5,10,355,S887,35-44,"Dubai, UAE",Female,7.25,Standard,4.09,No,51
+P7757,Washing Machine,Home Appliances,1256.73,20,10,271,S285,35-44,"Phoenix, USA",Male,18.99,Express,18.97,No,85
+P7636,Washing Machine,Home Appliances,1051.69,5,12,411,S640,45-54,"Dubai, UAE",Female,26.4,Standard,8.92,No,6
+P9861,Hiking Shoes,Footwear,115.13,10,8,30,S318,25-34,"Chicago, USA",Female,37.67,Overnight,16.09,Yes,28
+P6107,Textbooks,Books,498.83,10,5,255,S537,35-44,"Phoenix, USA",Male,4.09,Overnight,14.35,Yes,55
+P9542,Headphones,Electronics,669.5,5,12,420,S127,55+,"Chicago, USA",Male,3.47,Express,14.99,No,65
+P8629,Magazines,Books,1860.15,20,12,461,S176,45-54,"Tokyo, Japan",Male,43.27,Standard,3.18,Yes,34
+P7935,Sneakers,Footwear,538.26,25,12,289,S932,55+,"New York, USA",Non-Binary,40.01,Overnight,18.88,No,88
+P1838,Cookbooks,Books,429.29,0,15,64,S668,18-24,"New York, USA",Non-Binary,30.15,Express,11.13,No,42
+P8357,Cookbooks,Books,840.05,15,5,357,S171,18-24,"Sydney, Australia",Female,0.45,Express,2.92,Yes,54
+P2916,Washing Machine,Home Appliances,602.67,20,10,300,S409,45-54,"Los Angeles, USA",Non-Binary,29.87,Standard,2.61,Yes,75
+P3081,Magazines,Books,1993.22,15,12,277,S176,35-44,"Phoenix, USA",Non-Binary,49.91,Standard,8.77,No,35
+P6638,Microwave,Home Appliances,1143.1,20,10,174,S276,45-54,"Sydney, Australia",Male,28.09,Standard,11.8,No,0
+P8524,Washing Machine,Home Appliances,759.83,5,8,14,S324,35-44,"Tokyo, Japan",Female,3.93,Overnight,16.68,No,5
+P7375,Jacket,Apparel,174.83,5,12,292,S333,55+,"Chicago, USA",Male,14.57,Overnight,7.73,No,56
+P5648,Laptop,Electronics,1920.55,0,5,495,S347,45-54,"Berlin, Germany",Non-Binary,28.55,Standard,12.3,No,12
+P6187,Smartphone,Electronics,588.61,20,8,327,S934,25-34,"Tokyo, Japan",Non-Binary,45.48,Overnight,3.34,No,39
+P6626,Monitor,Electronics,956.08,0,5,109,S817,45-54,Singapore,Male,14.92,Express,17.08,No,74
+P9977,Formal Shoes,Footwear,325.22,25,15,382,S817,35-44,"New York, USA",Non-Binary,27.1,Overnight,12.86,Yes,53
+P4631,Dress,Apparel,1653.86,5,8,342,S808,25-34,"Los Angeles, USA",Male,49.2,Standard,11.28,Yes,76
+P2086,Smartwatch,Electronics,1448.82,0,15,320,S783,18-24,"Berlin, Germany",Non-Binary,9.25,Overnight,7.71,No,42
+P7487,Tablet,Electronics,1344.48,0,10,400,S946,35-44,"Mumbai, India",Male,3.38,Express,16.45,Yes,62
+P6034,Heels,Footwear,167.87,0,10,19,S593,25-34,"Berlin, Germany",Male,31.94,Standard,19.59,No,78
+P2813,Comics,Books,1060.37,5,8,444,S519,45-54,"Los Angeles, USA",Non-Binary,7.83,Standard,3.29,Yes,27
+P2913,Dress,Apparel,391.65,15,12,47,S474,25-34,"Houston, USA",Male,47.81,Overnight,3.47,No,2
+P9690,Sweater,Apparel,505.2,10,10,113,S187,25-34,"Phoenix, USA",Non-Binary,26.15,Express,19.7,No,34
+P5013,Boots,Footwear,1315.57,5,10,450,S867,45-54,"Chicago, USA",Non-Binary,49.42,Overnight,16.52,No,40
+P1751,Laptop,Electronics,158.57,20,15,17,S190,55+,"Tokyo, Japan",Female,0.42,Standard,2.39,Yes,75
+P8959,Vacuum Cleaner,Home Appliances,125.33,5,8,481,S774,25-34,"Tokyo, Japan",Male,8.35,Overnight,8.53,Yes,16
+P8647,Graphic Novels,Books,695.42,10,5,453,S441,18-24,"Tokyo, Japan",Non-Binary,43.69,Standard,1.85,No,54
+P8247,Non-Fiction,Books,1183.91,15,15,468,S383,18-24,"New York, USA",Non-Binary,1.24,Standard,2.98,Yes,60
+P6165,Jeans,Apparel,1818.81,5,10,357,S214,25-34,"New York, USA",Male,11.36,Standard,19.4,No,42
+P8552,Dishwasher,Home Appliances,1154.86,10,8,298,S785,45-54,"Berlin, Germany",Male,42.34,Standard,11.13,Yes,18
+P2841,Air Conditioner,Home Appliances,501.03,25,8,482,S687,45-54,"Dubai, UAE",Non-Binary,30.08,Express,6.92,Yes,81
+P9327,Graphic Novels,Books,1482.58,5,12,148,S302,35-44,"Los Angeles, USA",Female,2.56,Overnight,19.11,No,52
+P3261,Monitor,Electronics,1604.21,25,12,498,S838,35-44,"Sydney, Australia",Non-Binary,47.61,Overnight,19.33,No,69
+P8443,Skirt,Apparel,977.42,15,8,432,S215,45-54,"Tokyo, Japan",Non-Binary,6.75,Express,7.87,No,63
+P2467,Textbooks,Books,68.0,5,10,27,S223,25-34,"Dubai, UAE",Male,2.36,Overnight,2.6,No,43
+P1789,Headphones,Electronics,1839.71,25,10,494,S852,45-54,"Phoenix, USA",Non-Binary,4.35,Express,15.63,Yes,59
+P1253,Smartwatch,Electronics,1399.59,10,10,276,S242,18-24,"Mumbai, India",Female,43.6,Express,17.37,No,89
+P5673,Camera,Electronics,823.74,0,5,443,S738,25-34,"Mumbai, India",Female,30.69,Overnight,8.17,Yes,60
+P5700,Graphic Novels,Books,473.86,0,8,186,S604,35-44,"Dubai, UAE",Non-Binary,13.65,Express,7.5,No,41
+P8846,Dishwasher,Home Appliances,1670.63,25,15,359,S915,45-54,"Houston, USA",Female,46.82,Overnight,12.99,No,48
+P6237,Tablet,Electronics,1990.06,5,12,470,S440,18-24,"Mumbai, India",Male,28.31,Standard,14.86,No,3
+P4870,Magazines,Books,1724.87,10,10,355,S951,55+,"Tokyo, Japan",Male,31.48,Express,6.71,No,90
+P5179,Formal Shoes,Footwear,792.32,5,8,36,S234,55+,"Berlin, Germany",Non-Binary,26.59,Standard,13.81,No,38
+P1232,Cookbooks,Books,1673.25,25,15,116,S403,55+,"Dubai, UAE",Non-Binary,12.75,Express,7.78,No,15
+P8605,Washing Machine,Home Appliances,1770.7,10,5,175,S647,55+,"London, UK",Male,42.47,Express,17.13,Yes,95
+P6997,Washing Machine,Home Appliances,1813.22,15,12,360,S554,35-44,"Tokyo, Japan",Non-Binary,32.92,Overnight,10.26,No,5
+P1277,Laptop,Electronics,424.02,15,12,207,S332,25-34,"New York, USA",Male,14.18,Express,15.58,No,21
+P2640,Shirt,Apparel,623.43,25,12,371,S365,45-54,"Dubai, UAE",Male,36.16,Express,7.4,No,57
+P7934,Socks,Apparel,45.97,20,12,180,S534,25-34,"New York, USA",Non-Binary,21.99,Express,1.02,No,51
+P6261,Washing Machine,Home Appliances,187.01,15,12,38,S964,45-54,"Los Angeles, USA",Female,25.54,Standard,18.62,Yes,87
+P5008,Microwave,Home Appliances,1387.7,25,10,462,S208,25-34,"Berlin, Germany",Male,37.65,Overnight,11.54,No,65
+P7754,Textbooks,Books,1854.97,20,8,342,S163,35-44,"Chicago, USA",Non-Binary,7.19,Express,4.17,No,20
+P8325,Microwave,Home Appliances,489.35,15,10,356,S298,35-44,"New York, USA",Non-Binary,35.77,Standard,6.36,No,79
+P9016,Fiction,Books,1133.48,20,8,141,S410,55+,"Toronto, Canada",Male,7.75,Standard,9.44,Yes,73
+P4708,Slippers,Footwear,592.32,10,8,85,S479,25-34,"Phoenix, USA",Male,2.89,Standard,9.49,Yes,40
+P8417,Air Conditioner,Home Appliances,67.53,25,10,292,S554,55+,"Houston, USA",Male,48.87,Overnight,9.56,No,51
+P5939,Gaming Console,Electronics,134.09,10,8,323,S762,18-24,"Phoenix, USA",Male,49.79,Express,15.82,No,45
+P3982,T-shirt,Apparel,1405.61,0,5,347,S944,35-44,"Paris, France",Female,43.97,Express,17.17,Yes,15
+P1914,Jacket,Apparel,741.21,10,10,269,S214,25-34,"London, UK",Non-Binary,2.77,Express,8.77,No,16
+P8346,Jacket,Apparel,714.82,25,8,159,S955,18-24,"Mumbai, India",Non-Binary,37.75,Standard,8.01,Yes,21
+P4329,Gaming Console,Electronics,137.55,20,8,419,S396,25-34,"Cape Town, South Africa",Male,34.62,Express,16.74,No,74
+P2286,Speaker,Electronics,1707.71,25,15,218,S665,55+,"Paris, France",Male,31.15,Overnight,6.41,Yes,82
+P9393,Jeans,Apparel,1992.83,15,8,296,S350,18-24,"Los Angeles, USA",Male,11.77,Overnight,19.69,No,31
+P6369,Air Conditioner,Home Appliances,1599.18,0,8,158,S999,25-34,"London, UK",Female,44.73,Express,13.44,Yes,6
+P6586,Slippers,Footwear,108.78,25,12,178,S711,35-44,"Paris, France",Non-Binary,28.32,Express,11.95,No,45
+P8560,Shorts,Apparel,1780.4,10,5,38,S712,25-34,"Paris, France",Non-Binary,45.61,Express,15.24,No,55
+P7952,Slippers,Footwear,1264.06,5,15,305,S738,18-24,"Dubai, UAE",Female,17.68,Overnight,18.31,No,16
+P2924,Smartwatch,Electronics,554.47,25,12,261,S175,35-44,"Paris, France",Female,48.6,Standard,19.38,Yes,24
+P1662,Dishwasher,Home Appliances,180.56,15,8,428,S548,18-24,"Houston, USA",Male,36.25,Express,4.35,Yes,79
+P9048,Dishwasher,Home Appliances,1621.96,15,12,170,S852,45-54,"Toronto, Canada",Female,34.12,Express,18.12,No,54
+P1315,Camera,Electronics,576.9,20,12,464,S128,18-24,"New York, USA",Female,18.4,Overnight,15.55,Yes,20
+P7109,Toaster,Home Appliances,1899.33,10,10,329,S985,25-34,"Dubai, UAE",Male,40.96,Express,2.39,No,93
+P7427,Dishwasher,Home Appliances,1741.88,10,5,295,S485,55+,"Chicago, USA",Female,22.23,Standard,12.38,No,74
+P2857,Hiking Shoes,Footwear,1027.77,10,5,9,S741,35-44,Singapore,Female,26.55,Standard,1.89,Yes,66
+P8519,Smartphone,Electronics,1109.39,20,10,179,S456,18-24,"Mumbai, India",Non-Binary,3.63,Express,11.76,No,36
+P2375,Smartwatch,Electronics,142.29,20,12,441,S295,55+,"Paris, France",Non-Binary,48.98,Overnight,17.5,Yes,69
+P5868,Refrigerator,Home Appliances,126.63,10,15,246,S985,18-24,"Toronto, Canada",Female,12.52,Standard,7.61,Yes,60
+P2183,Heels,Footwear,930.55,10,12,376,S625,18-24,"Sydney, Australia",Non-Binary,39.37,Express,10.71,Yes,75
+P2731,Slippers,Footwear,692.42,0,10,284,S767,25-34,"London, UK",Male,42.08,Standard,11.85,Yes,53
+P8418,Laptop,Electronics,1430.44,5,8,370,S629,45-54,"Cape Town, South Africa",Female,11.73,Express,5.32,No,40
+P1884,Dishwasher,Home Appliances,1329.05,5,5,122,S715,35-44,Singapore,Non-Binary,38.51,Standard,13.26,Yes,58
+P9536,Slippers,Footwear,1640.94,20,8,340,S509,45-54,"Houston, USA",Male,8.88,Overnight,14.76,Yes,17
+P5024,Headphones,Electronics,1641.86,10,8,88,S446,18-24,"Houston, USA",Male,33.22,Overnight,13.33,No,82
+P5861,Boots,Footwear,883.71,25,15,46,S413,35-44,"Paris, France",Non-Binary,13.42,Express,13.05,No,60
+P4692,Slippers,Footwear,232.56,25,5,450,S667,35-44,"Houston, USA",Non-Binary,30.55,Express,2.07,Yes,11
+P5439,Smartwatch,Electronics,904.31,25,5,122,S863,25-34,"Chicago, USA",Non-Binary,31.46,Standard,2.75,No,72
+P3720,Headphones,Electronics,1215.4,20,12,308,S737,35-44,"Houston, USA",Non-Binary,9.99,Standard,14.32,Yes,61
+P2466,Sneakers,Footwear,1713.79,20,15,28,S668,25-34,"Chicago, USA",Non-Binary,3.67,Express,19.3,No,5
+P1714,Speaker,Electronics,807.1,15,12,223,S180,55+,"Los Angeles, USA",Male,3.5,Standard,4.95,Yes,19
+P6172,Comics,Books,197.03,10,15,181,S567,25-34,"Chicago, USA",Female,8.91,Express,10.11,No,21
+P8031,Slippers,Footwear,438.24,0,12,388,S340,18-24,"Sydney, Australia",Female,9.81,Standard,8.68,No,85
+P6696,Jacket,Apparel,1939.78,25,12,224,S366,55+,"Sydney, Australia",Male,3.99,Overnight,1.92,Yes,18
+P5056,Slippers,Footwear,588.24,20,5,299,S200,55+,"Cape Town, South Africa",Male,44.78,Standard,19.13,Yes,37
+P7007,Heels,Footwear,302.02,15,10,147,S251,18-24,"Dubai, UAE",Male,23.08,Express,12.42,No,85
+P1331,Sandals,Footwear,1412.3,15,5,249,S955,55+,"Tokyo, Japan",Non-Binary,4.97,Overnight,13.81,Yes,19
+P8803,Non-Fiction,Books,1629.84,5,8,396,S148,35-44,"Paris, France",Male,48.29,Standard,14.08,Yes,28
+P9890,Smartwatch,Electronics,1560.38,10,15,205,S933,45-54,"London, UK",Male,24.97,Express,5.46,Yes,21
+P1304,Refrigerator,Home Appliances,1627.56,10,10,320,S881,18-24,"Sydney, Australia",Non-Binary,11.67,Standard,15.03,Yes,14
+P8172,Monitor,Electronics,1260.94,25,5,190,S248,35-44,"New York, USA",Male,15.87,Standard,2.85,No,18
+P7920,Tablet,Electronics,1345.99,15,10,155,S794,18-24,"New York, USA",Female,13.58,Overnight,10.32,No,36
+P6927,Laptop,Electronics,187.03,15,5,145,S634,45-54,"Phoenix, USA",Female,18.44,Express,13.92,Yes,49
+P5138,Washing Machine,Home Appliances,682.7,15,8,303,S486,18-24,"Cape Town, South Africa",Non-Binary,33.79,Standard,12.07,No,49
+P5660,Formal Shoes,Footwear,84.59,5,12,421,S436,45-54,"Houston, USA",Non-Binary,16.58,Overnight,6.51,Yes,91
+P3740,Hiking Shoes,Footwear,420.15,25,5,447,S264,25-34,"Phoenix, USA",Female,29.84,Overnight,10.85,Yes,51
+P6497,Tablet,Electronics,1766.18,10,5,296,S394,45-54,"Tokyo, Japan",Non-Binary,29.28,Standard,6.84,No,20
+P6628,T-shirt,Apparel,443.63,25,15,480,S462,25-34,"Los Angeles, USA",Non-Binary,20.54,Overnight,13.15,Yes,39
+P6153,Flats,Footwear,1920.92,15,8,38,S303,35-44,"Cape Town, South Africa",Non-Binary,11.07,Overnight,15.68,No,9
+P3909,Fiction,Books,734.38,0,10,10,S976,45-54,"London, UK",Male,22.02,Standard,15.86,Yes,87
+P5595,Shorts,Apparel,1393.25,0,10,110,S953,35-44,"London, UK",Male,39.47,Express,19.59,No,94
+P6409,Non-Fiction,Books,1087.77,0,8,356,S217,18-24,"Dubai, UAE",Non-Binary,15.65,Express,15.62,Yes,82
+P3726,Skirt,Apparel,1761.05,0,8,107,S777,25-34,"Chicago, USA",Non-Binary,40.91,Standard,10.17,No,76
+P6182,Vacuum Cleaner,Home Appliances,1480.44,15,15,487,S681,25-34,"Sydney, Australia",Male,40.29,Overnight,12.33,No,31
+P7874,Running Shoes,Footwear,887.95,10,15,215,S834,35-44,"London, UK",Non-Binary,38.66,Express,1.9,No,68
+P5920,Hiking Shoes,Footwear,1356.02,25,15,492,S577,25-34,"Tokyo, Japan",Female,32.25,Standard,11.61,No,74
+P8686,Magazines,Books,107.0,5,15,104,S480,45-54,"Houston, USA",Female,16.5,Standard,7.33,Yes,93
+P3739,Refrigerator,Home Appliances,583.57,25,5,389,S262,55+,"Dubai, UAE",Female,14.12,Standard,12.55,Yes,97
+P3610,Graphic Novels,Books,1056.9,10,15,439,S713,45-54,"Mumbai, India",Female,42.93,Standard,4.55,No,71
+P8352,Dishwasher,Home Appliances,1317.13,5,8,84,S847,35-44,"Mumbai, India",Male,12.45,Express,13.13,No,97
+P7313,Sandals,Footwear,686.92,0,15,161,S187,45-54,"Chicago, USA",Female,49.82,Express,16.58,Yes,73
+P3784,Speaker,Electronics,384.69,15,15,33,S110,45-54,"Berlin, Germany",Female,49.22,Overnight,4.9,No,14
+P5090,Non-Fiction,Books,1875.18,25,15,335,S405,45-54,Singapore,Male,24.85,Express,5.68,Yes,36
+P3685,Air Conditioner,Home Appliances,452.71,20,12,395,S862,25-34,"Dubai, UAE",Male,31.99,Overnight,18.56,No,48
+P8063,Blender,Home Appliances,1363.88,5,5,104,S448,18-24,"Los Angeles, USA",Female,28.39,Overnight,3.06,Yes,2
+P6656,Camera,Electronics,1665.5,10,10,159,S629,45-54,"Houston, USA",Male,13.57,Standard,7.25,Yes,1
+P8423,Fiction,Books,156.01,15,15,480,S971,25-34,"London, UK",Female,38.73,Overnight,3.47,Yes,85
+P9161,Jacket,Apparel,1056.72,10,15,342,S967,45-54,"Mumbai, India",Male,9.03,Overnight,16.26,No,3
+P8328,Tablet,Electronics,40.35,15,5,49,S373,18-24,"Tokyo, Japan",Male,37.15,Standard,13.74,No,67
+P3744,Dishwasher,Home Appliances,382.67,0,5,406,S826,55+,"Los Angeles, USA",Non-Binary,37.75,Overnight,1.77,No,56
+P4189,Sandals,Footwear,78.39,10,10,487,S427,35-44,"Paris, France",Female,12.9,Overnight,8.28,Yes,38
+P4557,Hiking Shoes,Footwear,1321.97,5,15,389,S907,45-54,"Dubai, UAE",Male,17.38,Standard,3.98,Yes,32
+P8710,Microwave,Home Appliances,1376.62,25,5,447,S658,35-44,"New York, USA",Male,32.05,Express,8.53,Yes,94
+P5149,Tablet,Electronics,1727.37,5,12,30,S152,35-44,"Mumbai, India",Female,14.49,Overnight,8.47,No,28
+P6587,Biographies,Books,261.53,5,15,450,S120,18-24,"Berlin, Germany",Female,45.66,Express,6.2,No,32
+P2629,Heels,Footwear,1638.71,15,10,254,S562,55+,"Tokyo, Japan",Female,37.86,Standard,3.64,Yes,73
+P1541,Sandals,Footwear,1317.65,0,8,92,S948,45-54,"New York, USA",Female,24.06,Express,11.64,No,4
+P1744,Smartwatch,Electronics,716.9,25,10,80,S117,35-44,"Tokyo, Japan",Male,30.13,Standard,11.47,Yes,85
+P7159,Dress,Apparel,747.89,5,10,55,S364,35-44,"Berlin, Germany",Female,1.44,Standard,11.7,Yes,89
+P1992,Refrigerator,Home Appliances,196.87,15,5,369,S106,55+,"Phoenix, USA",Male,30.15,Standard,9.2,No,19
+P4062,Formal Shoes,Footwear,912.45,10,10,6,S553,25-34,"Berlin, Germany",Non-Binary,8.94,Overnight,5.26,No,31
+P2613,T-shirt,Apparel,352.92,10,12,10,S572,18-24,"London, UK",Male,18.41,Express,5.64,Yes,76
+P4518,Air Conditioner,Home Appliances,303.76,5,5,358,S826,45-54,"Phoenix, USA",Male,31.88,Standard,4.77,No,50
+P6362,Graphic Novels,Books,58.51,5,12,100,S632,25-34,"Sydney, Australia",Male,11.51,Standard,14.72,Yes,41
+P3118,Toaster,Home Appliances,85.33,20,15,252,S362,25-34,Singapore,Female,33.8,Standard,16.2,No,78
+P3730,Refrigerator,Home Appliances,1264.26,25,12,12,S924,18-24,"Mumbai, India",Non-Binary,29.65,Express,2.58,No,85
+P4088,Running Shoes,Footwear,909.57,0,12,86,S801,35-44,"Toronto, Canada",Female,45.02,Overnight,17.43,Yes,20
+P2410,Heels,Footwear,534.62,0,15,314,S282,25-34,"New York, USA",Male,41.65,Standard,16.52,No,32
+P7076,Refrigerator,Home Appliances,925.31,10,8,56,S169,25-34,"Toronto, Canada",Non-Binary,8.85,Overnight,12.96,Yes,77
+P3817,Shirt,Apparel,1029.75,5,8,37,S229,18-24,"Toronto, Canada",Non-Binary,22.7,Express,5.71,No,26
+P8835,Blender,Home Appliances,656.85,5,12,405,S467,18-24,"Paris, France",Non-Binary,2.36,Overnight,19.67,Yes,3
+P3658,Heels,Footwear,871.88,20,15,33,S679,18-24,"Phoenix, USA",Female,43.7,Overnight,6.46,Yes,2
+P6855,Running Shoes,Footwear,1960.29,25,10,287,S321,18-24,"Cape Town, South Africa",Male,16.36,Overnight,9.27,No,10
+P4084,Flats,Footwear,1150.96,20,15,44,S901,25-34,"Berlin, Germany",Male,46.78,Overnight,10.98,No,37
+P4387,Camera,Electronics,1893.64,5,15,427,S147,55+,"Tokyo, Japan",Non-Binary,33.52,Standard,7.08,Yes,34
+P7493,Tablet,Electronics,1027.94,0,15,195,S340,25-34,"Sydney, Australia",Male,10.28,Express,3.33,Yes,91
+P2939,Comics,Books,1056.07,20,12,429,S573,35-44,"Toronto, Canada",Male,15.06,Express,18.31,No,76
+P7907,Microwave,Home Appliances,1877.68,25,10,479,S146,25-34,"Los Angeles, USA",Female,19.38,Standard,12.92,No,32
+P3416,Sandals,Footwear,40.36,10,10,62,S572,55+,"Cape Town, South Africa",Male,45.66,Express,14.09,No,49
+P4722,Jeans,Apparel,1394.27,10,15,171,S966,55+,"Los Angeles, USA",Male,25.22,Standard,19.99,Yes,0
+P8769,Jacket,Apparel,675.61,20,10,190,S323,25-34,"London, UK",Female,21.69,Overnight,18.26,Yes,88
+P5096,Sandals,Footwear,840.88,25,15,88,S633,55+,"Dubai, UAE",Male,41.72,Express,19.21,No,80
+P7772,Camera,Electronics,1676.27,20,10,286,S125,35-44,"Paris, France",Male,19.28,Standard,13.65,No,38
+P6650,Biographies,Books,668.29,0,15,65,S717,55+,"Tokyo, Japan",Non-Binary,11.63,Standard,11.96,No,16
+P2385,Cookbooks,Books,1735.75,0,10,270,S709,45-54,"Cape Town, South Africa",Male,16.98,Overnight,15.5,Yes,64
+P5355,Textbooks,Books,380.58,25,12,193,S525,25-34,"Phoenix, USA",Male,2.23,Overnight,8.27,Yes,29
+P3688,Shirt,Apparel,1484.55,10,8,55,S326,18-24,"Phoenix, USA",Female,37.32,Express,6.38,No,85
+P6218,Running Shoes,Footwear,404.7,0,10,341,S206,55+,"Chicago, USA",Male,12.14,Standard,17.58,No,88
+P1879,Smartwatch,Electronics,657.46,20,5,33,S280,45-54,"Toronto, Canada",Male,18.42,Overnight,3.81,No,77
+P4968,Shorts,Apparel,859.87,0,12,425,S685,18-24,"Berlin, Germany",Non-Binary,10.12,Overnight,11.47,Yes,45
+P3358,Toaster,Home Appliances,1939.02,0,10,312,S540,25-34,Singapore,Male,49.67,Overnight,2.38,Yes,80
