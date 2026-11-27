@@ -1,3 +1,13 @@
+# Benchmark: MySQL vs MongoDB
+
+Trabalho da disciplina **Modelagem e Projeto de Banco de Dados** (2026/2, EAD), professor Alexandre Barbosa de Souza.
+
+**Integrantes:** Marcos Guilherme Ferreira Vitório, Rodolfo Stein Morellato Rubim e Davi Nunes de Lima Pinto.
+
+O projeto compara o MySQL (relacional) e o MongoDB (documental) em 5 operações
+(inserção em massa, consulta simples, consulta complexa, atualização em lote e exclusão em lote),
+usando um dataset de e-commerce em 3 tamanhos: 1 mil, 100 mil e 300 mil registros.
+
 # Modelagem-e-Projeto-de-Banco-de-Dados-Datasets
 | Item | Configuração |
 | --- | --- |
