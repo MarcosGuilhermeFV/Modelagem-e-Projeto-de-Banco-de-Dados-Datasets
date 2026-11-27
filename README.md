@@ -1,0 +1,124 @@
+# Modelagem-e-Projeto-de-Banco-de-Dados-Datasets
+| Item | Configuração |
+| --- | --- |
+| Processador | Intel Core i5-8350U, 1,70 GHz (4 núcleos, 8 threads) |
+| Memória RAM | 8 GB (7,8 GB utilizáveis) |
+| Armazenamento | SSD SATA 256 GB (LITEON CV3-8D256) |
+| Sistema operacional | Windows 10 22H2 (build 19045) |
+| MySQL | 8.0.46 (WampServer) |
+| MongoDB | 8.0.38 (autenticação ativada) |
+| Python | 3.12.6 |
+
+Resultados: mediana de 3 rodadas, execução final em 27/11/2026.
+
+Resultados das 3 rodadas de execução:
+Sistema operacional: Windows-10-10.0.19045-SP0
+Processador: Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+Nucleos fisicos / logicos: 4 / 8
+Memoria RAM total: 7.8 GB
+Python: 3.12.6
+MySQL: 8.0.46
+MongoDB: 8.0.38
+
+=== Dataset pequeno (1000 registros) - rodada 1 ===
+  MySQL    insercao               0.125 s  CPU   4.7%  RAM    72.4 MB  (1000 linhas)
+  MySQL    consulta_simples       0.013 s  CPU   0.0%  RAM    72.5 MB  (1000 linhas)
+  MySQL    consulta_complexa      0.053 s  CPU   9.4%  RAM    73.7 MB  (5 linhas)
+  MySQL    atualizacao            0.093 s  CPU   1.8%  RAM    75.3 MB  (205 linhas)
+  MySQL    exclusao               0.080 s  CPU   2.1%  RAM    76.6 MB  (65 linhas)
+  MongoDB  insercao               0.056 s  CPU   0.0%  RAM    32.3 MB  (1000 linhas)
+  MongoDB  consulta_simples       0.034 s  CPU   0.0%  RAM    32.6 MB  (1000 linhas)
+  MongoDB  consulta_complexa      0.296 s  CPU   1.3%  RAM    35.7 MB  (5 linhas)
+  MongoDB  atualizacao            0.043 s  CPU   0.0%  RAM    36.1 MB  (205 linhas)
+  MongoDB  exclusao               0.020 s  CPU   0.0%  RAM    36.3 MB  (65 linhas)
+
+=== Dataset pequeno (1000 registros) - rodada 2 ===
+  MySQL    insercao               0.090 s  CPU   6.2%  RAM    79.6 MB  (1000 linhas)
+  MySQL    consulta_simples       0.013 s  CPU   0.0%  RAM    79.6 MB  (1000 linhas)
+  MySQL    consulta_complexa      0.006 s  CPU   0.0%  RAM    79.9 MB  (5 linhas)
+  MySQL    atualizacao            0.016 s  CPU  13.0%  RAM    79.9 MB  (205 linhas)
+  MySQL    exclusao               0.022 s  CPU   6.3%  RAM    80.1 MB  (65 linhas)
+  MongoDB  insercao               0.022 s  CPU   6.3%  RAM    38.2 MB  (1000 linhas)
+  MongoDB  consulta_simples       0.007 s  CPU   0.0%  RAM    38.2 MB  (1000 linhas)
+  MongoDB  consulta_complexa      0.005 s  CPU   0.0%  RAM    38.2 MB  (5 linhas)
+  MongoDB  atualizacao            0.006 s  CPU   0.0%  RAM    38.3 MB  (205 linhas)
+  MongoDB  exclusao               0.005 s  CPU  12.2%  RAM    38.3 MB  (65 linhas)
+
+=== Dataset pequeno (1000 registros) - rodada 3 ===
+  MySQL    insercao               0.072 s  CPU   9.3%  RAM    81.8 MB  (1000 linhas)
+  MySQL    consulta_simples       0.009 s  CPU   0.0%  RAM    81.8 MB  (1000 linhas)
+  MySQL    consulta_complexa      0.006 s  CPU   0.0%  RAM    81.9 MB  (5 linhas)
+  MySQL    atualizacao            0.013 s  CPU  12.2%  RAM    82.0 MB  (205 linhas)
+  MySQL    exclusao               0.010 s  CPU  13.0%  RAM    82.1 MB  (65 linhas)
+  MongoDB  insercao               0.028 s  CPU   8.3%  RAM    39.8 MB  (1000 linhas)
+  MongoDB  consulta_simples       0.008 s  CPU   0.0%  RAM    39.8 MB  (1000 linhas)
+  MongoDB  consulta_complexa      0.005 s  CPU   0.0%  RAM    39.8 MB  (5 linhas)
+  MongoDB  atualizacao            0.007 s  CPU  12.2%  RAM    39.8 MB  (205 linhas)
+  MongoDB  exclusao               0.004 s  CPU   0.0%  RAM    39.8 MB  (65 linhas)
+
+=== Dataset medio (100000 registros) - rodada 1 ===
+  MySQL    insercao               5.409 s  CPU   7.3%  RAM   117.8 MB  (100000 linhas)
+  MySQL    consulta_simples       0.856 s  CPU   3.0%  RAM   118.4 MB  (100000 linhas)
+  MySQL    consulta_complexa      0.245 s  CPU  11.7%  RAM   120.2 MB  (5 linhas)
+  MySQL    atualizacao            0.478 s  CPU  12.5%  RAM   122.6 MB  (19864 linhas)
+  MySQL    exclusao               0.535 s  CPU  12.1%  RAM   125.5 MB  (6626 linhas)
+  MongoDB  insercao               2.265 s  CPU   7.3%  RAM   130.0 MB  (100000 linhas)
+  MongoDB  consulta_simples       1.449 s  CPU   0.7%  RAM   130.0 MB  (100000 linhas)
+  MongoDB  consulta_complexa      0.178 s  CPU  11.3%  RAM   130.1 MB  (5 linhas)
+  MongoDB  atualizacao            0.499 s  CPU  12.5%  RAM   135.0 MB  (19864 linhas)
+  MongoDB  exclusao               0.207 s  CPU  12.5%  RAM   138.1 MB  (6626 linhas)
+
+=== Dataset medio (100000 registros) - rodada 2 ===
+  MySQL    insercao               5.092 s  CPU   8.6%  RAM   145.9 MB  (100000 linhas)
+  MySQL    consulta_simples       0.957 s  CPU   3.7%  RAM   146.3 MB  (100000 linhas)
+  MySQL    consulta_complexa      0.259 s  CPU  12.5%  RAM   148.0 MB  (5 linhas)
+  MySQL    atualizacao            0.502 s  CPU  12.5%  RAM   149.7 MB  (19864 linhas)
+  MySQL    exclusao               0.550 s  CPU  12.5%  RAM   152.7 MB  (6626 linhas)
+  MongoDB  insercao               2.288 s  CPU   8.3%  RAM   193.7 MB  (100000 linhas)
+  MongoDB  consulta_simples       1.188 s  CPU   2.8%  RAM   202.7 MB  (100000 linhas)
+  MongoDB  consulta_complexa      0.160 s  CPU  12.4%  RAM   202.7 MB  (5 linhas)
+  MongoDB  atualizacao            0.439 s  CPU  12.5%  RAM   202.8 MB  (19864 linhas)
+  MongoDB  exclusao               0.232 s  CPU  12.5%  RAM   202.8 MB  (6626 linhas)
+
+=== Dataset medio (100000 registros) - rodada 3 ===
+  MySQL    insercao              11.069 s  CPU   4.1%  RAM   165.6 MB  (100000 linhas)
+  MySQL    consulta_simples       0.823 s  CPU   3.5%  RAM   165.9 MB  (100000 linhas)
+  MySQL    consulta_complexa      0.246 s  CPU  10.9%  RAM   167.9 MB  (5 linhas)
+  MySQL    atualizacao            0.471 s  CPU  12.9%  RAM   168.7 MB  (19864 linhas)
+  MySQL    exclusao               0.549 s  CPU  12.1%  RAM   170.6 MB  (6626 linhas)
+  MongoDB  insercao               4.582 s  CPU   3.7%  RAM   207.1 MB  (100000 linhas)
+  MongoDB  consulta_simples       0.999 s  CPU   0.8%  RAM   207.1 MB  (100000 linhas)
+  MongoDB  consulta_complexa      0.187 s  CPU  12.5%  RAM   207.1 MB  (5 linhas)
+  MongoDB  atualizacao            0.556 s  CPU  12.5%  RAM   207.1 MB  (19864 linhas)
+  MongoDB  exclusao               0.155 s  CPU  11.3%  RAM   207.1 MB  (6626 linhas)
+
+=== Dataset grande (300000 registros) - rodada 1 ===
+  MySQL    insercao              14.783 s  CPU   8.7%  RAM   191.1 MB  (300000 linhas)
+  MySQL    consulta_simples       2.455 s  CPU   3.9%  RAM   191.4 MB  (300000 linhas)
+  MySQL    consulta_complexa      4.480 s  CPU   2.4%  RAM   196.0 MB  (5 linhas)
+  MySQL    atualizacao            1.982 s  CPU  10.2%  RAM   201.3 MB  (60060 linhas)
+  MySQL    exclusao               1.759 s  CPU  12.9%  RAM   197.3 MB  (20049 linhas)
+  MongoDB  insercao              10.067 s  CPU   5.7%  RAM   307.4 MB  (300000 linhas)
+  MongoDB  consulta_simples       5.838 s  CPU   1.0%  RAM   318.7 MB  (300000 linhas)
+  MongoDB  consulta_complexa      0.477 s  CPU  12.1%  RAM   318.7 MB  (5 linhas)
+  MongoDB  atualizacao            1.281 s  CPU  12.7%  RAM   318.7 MB  (60060 linhas)
+  MongoDB  exclusao               0.597 s  CPU  12.5%  RAM   318.7 MB  (20049 linhas)
+
+=== Dataset grande (300000 registros) - rodada 2 ===
+  MySQL    insercao              16.003 s  CPU   8.4%  RAM   210.6 MB  (300000 linhas)
+  MySQL    consulta_simples       3.123 s  CPU   3.4%  RAM   182.7 MB  (300000 linhas)
+  MySQL    atualizacao            3.420 s  CPU   6.2%  RAM   191.8 MB  (60060 linhas)
+  MySQL    exclusao               1.791 s  CPU  12.2%  RAM   191.7 MB  (20049 linhas)
+  MongoDB  insercao               9.778 s  CPU   5.5%  RAM   342.8 MB  (300000 linhas)
+  MongoDB  consulta_simples       6.494 s  CPU   0.7%  RAM   351.5 MB  (300000 linhas)
+  MongoDB  consulta_complexa      0.533 s  CPU  12.1%  RAM   351.5 MB  (5 linhas)
+  MongoDB  exclusao               0.661 s  CPU   9.0%  RAM   352.0 MB  (20049 linhas)
+  MySQL    insercao              14.628 s  CPU   8.4%  RAM   192.7 MB  (300000 linhas)
+  MySQL    consulta_simples       4.540 s  CPU   2.1%  RAM   193.0 MB  (300000 linhas)
+  MySQL    atualizacao            3.256 s  CPU   7.0%  RAM   198.0 MB  (60060 linhas)
+  MySQL    exclusao               2.145 s  CPU  12.6%  RAM   190.0 MB  (20049 linhas)
+  MongoDB  insercao               9.327 s  CPU   5.9%  RAM   350.4 MB  (300000 linhas)
+  MongoDB  consulta_simples       6.221 s  CPU   0.5%  RAM   328.0 MB  (300000 linhas)
+  MongoDB  consulta_complexa      0.400 s  CPU  12.5%  RAM   328.9 MB  (5 linhas)
+  MongoDB  atualizacao            1.985 s  CPU  12.6%  RAM   329.2 MB  (60060 linhas)
+  MongoDB  exclusao               0.444 s  CPU  13.4%  RAM   329.3 MB  (20049 linhas)
